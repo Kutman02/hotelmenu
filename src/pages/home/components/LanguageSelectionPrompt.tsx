@@ -10,7 +10,7 @@ export function LanguageSelectionPrompt({ onSelectLanguage }: LanguageSelectionP
     <div className="min-h-screen bg-slate-100 flex items-center justify-center px-4">
       <div className="w-full max-w-md rounded-2xl border border-slate-200 bg-white p-6 shadow-lg">
         <h1 className="mb-2 text-2xl font-bold text-slate-900">Choose language</h1>
-        <p className="mb-5 text-sm text-slate-600">Выберите язык · Dil seçin · Sprache wählen</p>
+        <p className="mb-5 text-sm text-slate-600">Выберите язык · Dil seçin · Sprache wählen · Тилди тандаңыз</p>
 
         <div className="space-y-2">
           {LANGUAGES.map((language) => (

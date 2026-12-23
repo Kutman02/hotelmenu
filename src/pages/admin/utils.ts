@@ -3,7 +3,7 @@ import type { FieldTranslations, MenuCategory, MenuData, MenuItem } from '../../
 
 export const FALLBACK_DISH_IMAGE = fallbackDishImage;
 
-export const emptyTranslations = (): FieldTranslations => ({ en: '', ru: '', tr: '', de: '' });
+export const emptyTranslations = (): FieldTranslations => ({ en: '', ru: '', tr: '', de: '', ky: '' });
 
 export const createMenuItem = (): MenuItem => ({
   id: `item_${Date.now()}`,
@@ -25,7 +25,7 @@ export const createMenuItem = (): MenuItem => ({
 export const createCategory = (): MenuCategory => ({
   id: `category_${Date.now()}`,
   name: 'New Category',
-  displayName: { en: 'New Category', ru: 'Новая категория', tr: 'Yeni kategori', de: 'Neue Kategorie' },
+  displayName: { en: 'New Category', ru: 'Новая категория', tr: 'Yeni kategori', de: 'Neue Kategorie', ky: 'Жаңы категория' },
   icon: '🍽️',
   group: 'your_selections',
   hidden: false,
@@ -54,10 +54,15 @@ export const normalizeTranslations = (value: FieldTranslations): FieldTranslatio
   ru: normalizeText(value.ru),
   tr: normalizeText(value.tr),
   de: normalizeText(value.de),
+  ky: normalizeText(value.ky),
 });
 
 export const getBestTranslation = (value: FieldTranslations) =>
-  normalizeText(value.en) || normalizeText(value.ru) || normalizeText(value.tr) || normalizeText(value.de);
+  normalizeText(value.en) ||
+  normalizeText(value.ru) ||
+  normalizeText(value.tr) ||
+  normalizeText(value.de) ||
+  normalizeText(value.ky);
 
 export const getCategoryLabel = (category: MenuCategory) =>
   getBestTranslation(category.displayName) || normalizeText(category.name) || normalizeText(category.id);
@@ -221,6 +226,7 @@ export const prepareCategory = (category: MenuCategory): MenuCategory => {
       ru: normalizeText(category.displayName.ru) || name,
       tr: normalizeText(category.displayName.tr) || name,
       de: normalizeText(category.displayName.de) || name,
+      ky: normalizeText(category.displayName.ky) || name,
     },
     items: category.items ?? [],
   };

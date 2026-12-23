@@ -42,6 +42,10 @@ const getCountLabel = (count: number, language: Language, group?: MenuCategoryTy
     return `${count} ${count === 1 ? 'Gericht' : 'Gerichte'}`;
   }
 
+  if (language === 'ky') {
+    return isBeverageCategory ? `${count} суусундук` : `${count} тамак`;
+  }
+
   return isBeverageCategory ? `${count} içecek` : `${count} ürün`;
 };
 
@@ -64,6 +68,12 @@ const getEmptyLabel = (language: Language, group?: MenuCategoryType['group']) =>
     return isBeverageCategory
       ? 'Derzeit keine Getränke in dieser Kategorie'
       : 'Derzeit keine Gerichte in dieser Kategorie';
+  }
+
+  if (language === 'ky') {
+    return isBeverageCategory
+      ? 'Бул категорияда азырынча суусундук жок'
+      : 'Бул категорияда азырынча тамак жок';
   }
 
   return isBeverageCategory

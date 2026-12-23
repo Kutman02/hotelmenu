@@ -5,6 +5,7 @@ export const cuisineSectionTitle: Record<Language, string> = {
   ru: 'Кухня',
   tr: 'Mutfak',
   de: 'Küche',
+  ky: 'Ашкана',
 };
 
 export const languageSectionTitle: Record<Language, string> = {
@@ -12,6 +13,7 @@ export const languageSectionTitle: Record<Language, string> = {
   ru: 'Язык',
   tr: 'Dil',
   de: 'Sprache',
+  ky: 'Тил',
 };
 
 export const drawerTitle: Record<Language, string> = {
@@ -19,6 +21,7 @@ export const drawerTitle: Record<Language, string> = {
   ru: 'Меню',
   tr: 'Menü',
   de: 'Speisekarte',
+  ky: 'Меню',
 };
 
 export const swipeToCloseHint: Record<Language, string> = {
@@ -26,6 +29,7 @@ export const swipeToCloseHint: Record<Language, string> = {
   ru: 'Смахните влево, чтобы закрыть',
   tr: 'Kapatmak için sola kaydırın',
   de: 'Zum Schließen nach links wischen',
+  ky: 'Жабуу үчүн солго сүрүңүз',
 };
 
 export const DRAWER_CLOSE_THRESHOLD = 90;

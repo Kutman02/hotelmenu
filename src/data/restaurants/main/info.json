@@ -5,13 +5,15 @@
     "en": "HotelMenu",
     "ru": "HotelMenu",
     "tr": "HotelMenu",
-    "de": "HotelMenu"
+    "de": "HotelMenu",
+    "ky": "HotelMenu"
   },
   "description": {
     "en": "Browse the menu and tell your waiter what you would like to order.",
     "ru": "Посмотрите меню и скажите официанту, что хотите заказать.",
     "tr": "Menüye göz atın ve siparişinizi garsona iletin.",
-    "de": "Stöbern Sie in der Speisekarte und bestellen Sie bei Ihrer Bedienung."
+    "de": "Stöbern Sie in der Speisekarte und bestellen Sie bei Ihrer Bedienung.",
+    "ky": "Менюну карап, каалаган тамагыңызды официантка айтыңыз."
   },
   "phone": "+1 (555) 010-0100",
   "email": "restaurant@hotelmenu.example",

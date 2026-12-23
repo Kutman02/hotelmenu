@@ -24,9 +24,9 @@ export const MenuCard = memo(function MenuCard({
   const description = item.description[language] || item.description.en || '';
   const imageSrc = item.thumbnail?.trim() || item.image?.trim() || FALLBACK_MENU_IMAGE;
   const labels = {
-    popular: { en: 'Popular', ru: 'Популярное', tr: 'Popüler', de: 'Beliebt' },
-    notAvailable: { en: 'Not Available', ru: 'Недоступно', tr: 'Mevcut Değil', de: 'Nicht verfügbar' },
-    complimentary: { en: 'Free', ru: 'Бесплатно', tr: 'Ücretsiz', de: 'Gratis' },
+    popular: { en: 'Popular', ru: 'Популярное', tr: 'Popüler', de: 'Beliebt', ky: 'Популярдуу' },
+    notAvailable: { en: 'Not Available', ru: 'Недоступно', tr: 'Mevcut Değil', de: 'Nicht verfügbar', ky: 'Жеткиликсиз' },
+    complimentary: { en: 'Free', ru: 'Бесплатно', tr: 'Ücretsiz', de: 'Gratis', ky: 'Акысыз' },
   } as const;
 
   return (

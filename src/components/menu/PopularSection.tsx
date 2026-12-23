@@ -17,12 +17,13 @@ export const PopularSection = memo(function PopularSection({
 }: PopularSectionProps) {
   if (items.length === 0) return null;
   const labels = {
-    title: { en: 'Most Popular', ru: 'Популярные блюда', tr: 'En Popülerler', de: 'Beliebt' },
+    title: { en: 'Most Popular', ru: 'Популярные блюда', tr: 'En Popülerler', de: 'Beliebt', ky: 'Популярдуу тамактар' },
     subtitle: {
       en: "Guest favorites you shouldn't miss",
       ru: 'Часто выбирают гости',
       tr: 'Misafirlerin en çok seçtiği ürünler',
       de: 'Von unseren Gästen am häufigsten gewählt',
+      ky: 'Коноктор көп тандаган тамактар',
     },
   } as const;
 

@@ -6,7 +6,8 @@
       "en": "Breakfast",
       "ru": "Завтраки",
       "tr": "Kahvaltı",
-      "de": "Frühstück"
+      "de": "Frühstück",
+      "ky": "Эртең мененки тамак"
     },
     "icon": "🍳",
     "group": "your_selections",
@@ -18,13 +19,15 @@
           "en": "Turkish Breakfast for Two",
           "ru": "Турецкий завтрак на двоих",
           "tr": "İki Kişilik Serpme Kahvaltı",
-          "de": "Türkisches Frühstück für zwei"
+          "de": "Türkisches Frühstück für zwei",
+          "ky": "Эки кишилик түрк эртең мененки тамагы"
         },
         "description": {
           "en": "Cheeses, olives, honey, homemade jams, vegetables and fresh bread.",
           "ru": "Сыры, оливки, мёд, домашние джемы, овощи и свежий хлеб.",
           "tr": "Peynirler, zeytin, bal, ev yapımı reçeller, sebzeler ve taze ekmek.",
-          "de": "Käse, Oliven, Honig, hausgemachte Marmeladen, Gemüse und frisches Brot."
+          "de": "Käse, Oliven, Honig, hausgemachte Marmeladen, Gemüse und frisches Brot.",
+          "ky": "Сырлар, зайтун, бал, үйдө жасалган кыямдар, жашылчалар жана жаңы бышкан нан."
         },
         "price": 24,
         "image": "/images/menu/turkish_breakfast.webp",
@@ -49,13 +52,15 @@
           "en": "Eggs with Kavurma",
           "ru": "Яичница с кавурмой",
           "tr": "Kavurmalı Yumurta",
-          "de": "Spiegeleier mit Kavurma"
+          "de": "Spiegeleier mit Kavurma",
+          "ky": "Кавурма кошулган куурулган жумуртка"
         },
         "description": {
           "en": "Fried eggs with tender braised beef, served in a copper pan.",
           "ru": "Глазунья с нежной тушёной говядиной в медной сковороде.",
           "tr": "Bakır sahanda dana kavurmalı yumurta.",
-          "de": "Spiegeleier mit zart geschmortem Rindfleisch in der Kupferpfanne."
+          "de": "Spiegeleier mit zart geschmortem Rindfleisch in der Kupferpfanne.",
+          "ky": "Жез табада жумшак бышкан уй эти менен куурулган жумуртка."
         },
         "price": 11,
         "image": "/images/menu/eggs_kavurma.webp",
@@ -78,13 +83,15 @@
           "en": "Herb Omelette",
           "ru": "Омлет с зеленью",
           "tr": "Otlu Omlet",
-          "de": "Kräuteromelett"
+          "de": "Kräuteromelett",
+          "ky": "Көк чөп кошулган омлет"
         },
         "description": {
           "en": "Three-egg omelette with fresh herbs and a small vegetable salad.",
           "ru": "Омлет из трёх яиц со свежей зеленью и овощным салатом.",
           "tr": "Taze otlu üç yumurtalı omlet, yanında sebze salatası.",
-          "de": "Omelett aus drei Eiern mit frischen Kräutern und kleinem Gemüsesalat."
+          "de": "Omelett aus drei Eiern mit frischen Kräutern und kleinem Gemüsesalat.",
+          "ky": "Үч жумурткадан жасалган омлет, жаңы көк чөптөр жана жашылча салаты."
         },
         "price": 9,
         "image": "/images/menu/omelette.webp",
@@ -107,13 +114,15 @@
           "en": "Avocado Toast with Poached Egg",
           "ru": "Тост с авокадо и яйцом пашот",
           "tr": "Poşe Yumurtalı Avokado Tost",
-          "de": "Avocado-Toast mit pochiertem Ei"
+          "de": "Avocado-Toast mit pochiertem Ei",
+          "ky": "Авокадо жана пашот жумурткасы кошулган тост"
         },
         "description": {
           "en": "Sourdough toast, crushed avocado, feta, microgreens and a poached egg.",
           "ru": "Хлеб на закваске, авокадо, фета, микрозелень и яйцо пашот.",
           "tr": "Ekşi mayalı ekmek, avokado, beyaz peynir, mikro filizler ve poşe yumurta.",
-          "de": "Sauerteigbrot, Avocado, Feta, Microgreens und pochiertes Ei."
+          "de": "Sauerteigbrot, Avocado, Feta, Microgreens und pochiertes Ei.",
+          "ky": "Ачыткыдан бышкан нан, авокадо, фета, микрокөктөр жана пашот жумурткасы."
         },
         "price": 12,
         "image": "/images/menu/avocado_toast.webp",
@@ -137,13 +146,15 @@
           "en": "Pancakes with Ice Cream",
           "ru": "Панкейки с мороженым",
           "tr": "Dondurmalı Pankek",
-          "de": "Pancakes mit Eis"
+          "de": "Pancakes mit Eis",
+          "ky": "Балмуздак кошулган панкейк"
         },
         "description": {
           "en": "Fluffy pancakes with vanilla ice cream, fruit and chocolate sauce.",
           "ru": "Пышные панкейки с ванильным мороженым, фруктами и шоколадным соусом.",
           "tr": "Vanilyalı dondurma, meyve ve çikolata soslu yumuşak pankek.",
-          "de": "Fluffige Pancakes mit Vanilleeis, Früchten und Schokoladensauce."
+          "de": "Fluffige Pancakes mit Vanilleeis, Früchten und Schokoladensauce.",
+          "ky": "Ваниль балмуздагы, мөмө жана шоколад соусу кошулган жумшак панкейктер."
         },
         "price": 10,
         "image": "/images/menu/pancakes.webp",
@@ -167,13 +178,15 @@
           "en": "Butter Croissant",
           "ru": "Сливочный круассан",
           "tr": "Tereyağlı Kruvasan",
-          "de": "Buttercroissant"
+          "de": "Buttercroissant",
+          "ky": "Каймак майлуу круассан"
         },
         "description": {
           "en": "Baked every morning. Best with a cup of coffee.",
           "ru": "Выпекаем каждое утро. Идеален с чашкой кофе.",
           "tr": "Her sabah taze pişirilir. Kahveyle çok yakışır.",
-          "de": "Jeden Morgen frisch gebacken. Perfekt zu einer Tasse Kaffee."
+          "de": "Jeden Morgen frisch gebacken. Perfekt zu einer Tasse Kaffee.",
+          "ky": "Күн сайын эртең менен бышырабыз. Кофе менен абдан даамдуу."
         },
         "price": 5,
         "image": "/images/menu/croissant.webp",
@@ -199,7 +212,8 @@
       "en": "Starters & Salads",
       "ru": "Закуски и салаты",
       "tr": "Başlangıçlar ve Salatalar",
-      "de": "Vorspeisen & Salate"
+      "de": "Vorspeisen & Salate",
+      "ky": "Закускалар жана салаттар"
     },
     "icon": "🥗",
     "group": "your_selections",
@@ -211,13 +225,15 @@
           "en": "Burrata with Arugula",
           "ru": "Буррата с рукколой",
           "tr": "Rokalı Burrata",
-          "de": "Burrata mit Rucola"
+          "de": "Burrata mit Rucola",
+          "ky": "Руккола кошулган буррата"
         },
         "description": {
           "en": "Creamy burrata, arugula, cherry tomatoes and olive oil.",
           "ru": "Нежная буррата, руккола, томаты черри и оливковое масло.",
           "tr": "Kremsi burrata, roka, çeri domates ve zeytinyağı.",
-          "de": "Cremige Burrata, Rucola, Kirschtomaten und Olivenöl."
+          "de": "Cremige Burrata, Rucola, Kirschtomaten und Olivenöl.",
+          "ky": "Назик буррата, руккола, черри помидору жана зайтун майы."
         },
         "price": 14,
         "image": "/images/menu/burrata.webp",
@@ -239,13 +255,15 @@
           "en": "Greek Salad",
           "ru": "Греческий салат",
           "tr": "Yunan Salatası",
-          "de": "Griechischer Salat"
+          "de": "Griechischer Salat",
+          "ky": "Грек салаты"
         },
         "description": {
           "en": "Tomatoes, cucumber, peppers, onion, olives and feta.",
           "ru": "Томаты, огурец, перец, лук, оливки и фета.",
           "tr": "Domates, salatalık, biber, soğan, zeytin ve beyaz peynir.",
-          "de": "Tomaten, Gurke, Paprika, Zwiebeln, Oliven und Feta."
+          "de": "Tomaten, Gurke, Paprika, Zwiebeln, Oliven und Feta.",
+          "ky": "Помидор, бадыраң, калемпир, пияз, зайтун жана фета."
         },
         "price": 11,
         "image": "/images/menu/greek_salad.webp",
@@ -267,13 +285,15 @@
           "en": "Caesar Salad",
           "ru": "Салат «Цезарь»",
           "tr": "Sezar Salata",
-          "de": "Caesar Salad"
+          "de": "Caesar Salad",
+          "ky": "«Цезарь» салаты"
         },
         "description": {
           "en": "Romaine lettuce, croutons, parmesan and classic Caesar dressing.",
           "ru": "Салат романо, гренки, пармезан и классический соус «Цезарь».",
           "tr": "Marul, kruton, parmesan ve klasik Sezar sosu.",
-          "de": "Romanasalat, Croûtons, Parmesan und klassisches Caesar-Dressing."
+          "de": "Romanasalat, Croûtons, Parmesan und klassisches Caesar-Dressing.",
+          "ky": "Романо салаты, кургатылган нан, пармезан жана классикалык «Цезарь» соусу."
         },
         "price": 12,
         "image": "/images/menu/caesar_salad.webp",
@@ -298,13 +318,15 @@
           "en": "Hummus",
           "ru": "Хумус",
           "tr": "Humus",
-          "de": "Hummus"
+          "de": "Hummus",
+          "ky": "Хумус"
         },
         "description": {
           "en": "Chickpea and tahini cream with olive oil and paprika.",
           "ru": "Паста из нута и тахини с оливковым маслом и паприкой.",
           "tr": "Zeytinyağı ve kırmızı biberli nohut ve tahin ezmesi.",
-          "de": "Kichererbsen-Tahini-Creme mit Olivenöl und Paprika."
+          "de": "Kichererbsen-Tahini-Creme mit Olivenöl und Paprika.",
+          "ky": "Зайтун майы жана паприка кошулган нокот менен тахини пастасы."
         },
         "price": 8,
         "image": "/images/menu/hummus.webp",
@@ -326,13 +348,15 @@
           "en": "Tomato Bruschetta",
           "ru": "Брускетта с томатами",
           "tr": "Domatesli Bruschetta",
-          "de": "Tomaten-Bruschetta"
+          "de": "Tomaten-Bruschetta",
+          "ky": "Помидор кошулган брускетта"
         },
         "description": {
           "en": "Toasted baguette with tomatoes, basil, parmesan and olives.",
           "ru": "Хрустящий багет с томатами, базиликом, пармезаном и оливками.",
           "tr": "Domates, fesleğen, parmesan ve zeytinli kızarmış baget.",
-          "de": "Geröstetes Baguette mit Tomaten, Basilikum, Parmesan und Oliven."
+          "de": "Geröstetes Baguette mit Tomaten, Basilikum, Parmesan und Oliven.",
+          "ky": "Помидор, райхан, пармезан жана зайтун кошулган кытырак багет."
         },
         "price": 9,
         "image": "/images/menu/bruschetta.webp",
@@ -357,7 +381,8 @@
       "en": "Soups",
       "ru": "Супы",
       "tr": "Çorbalar",
-      "de": "Suppen"
+      "de": "Suppen",
+      "ky": "Шорполор"
     },
     "icon": "🍲",
     "group": "your_selections",
@@ -369,13 +394,15 @@
           "en": "Lentil Soup",
           "ru": "Чечевичный суп",
           "tr": "Mercimek Çorbası",
-          "de": "Linsensuppe"
+          "de": "Linsensuppe",
+          "ky": "Жасмык шорпосу"
         },
         "description": {
           "en": "Silky lentil soup with cumin, lemon and coriander.",
           "ru": "Нежный чечевичный суп с зирой, лимоном и кинзой.",
           "tr": "Kimyon, limon ve kişnişli mercimek çorbası.",
-          "de": "Samtige Linsensuppe mit Kreuzkümmel, Zitrone und Koriander."
+          "de": "Samtige Linsensuppe mit Kreuzkümmel, Zitrone und Koriander.",
+          "ky": "Зира, лимон жана кинза кошулган назик жасмык шорпосу."
         },
         "price": 7,
         "image": "/images/menu/lentil_soup.webp",
@@ -395,13 +422,15 @@
           "en": "Tomato Cream Soup",
           "ru": "Томатный крем-суп",
           "tr": "Kremalı Domates Çorbası",
-          "de": "Tomatencremesuppe"
+          "de": "Tomatencremesuppe",
+          "ky": "Помидор крем-шорпосу"
         },
         "description": {
           "en": "Roasted tomatoes, cream and fresh basil.",
           "ru": "Запечённые томаты, сливки и свежий базилик.",
           "tr": "Közlenmiş domates, krema ve taze fesleğen.",
-          "de": "Geröstete Tomaten, Sahne und frisches Basilikum."
+          "de": "Geröstete Tomaten, Sahne und frisches Basilikum.",
+          "ky": "Бышырылган помидор, каймак жана жаңы райхан."
         },
         "price": 7,
         "image": "/images/menu/tomato_soup.webp",
@@ -423,13 +452,15 @@
           "en": "Cream of Mushroom Soup",
           "ru": "Грибной крем-суп",
           "tr": "Kremalı Mantar Çorbası",
-          "de": "Pilzcremesuppe"
+          "de": "Pilzcremesuppe",
+          "ky": "Козу карын крем-шорпосу"
         },
         "description": {
           "en": "Mushrooms and cream, served with crunchy croutons on request.",
           "ru": "Грибы и сливки, по желанию подаём с гренками.",
           "tr": "Mantar ve krema, isteğe göre krutonla servis edilir.",
-          "de": "Pilze und Sahne, auf Wunsch mit knusprigen Croûtons."
+          "de": "Pilze und Sahne, auf Wunsch mit knusprigen Croûtons.",
+          "ky": "Козу карын жана каймак, каалооңузга жараша кургатылган нан менен берилет."
         },
         "price": 8,
         "image": "/images/menu/mushroom_soup.webp",
@@ -453,7 +484,8 @@
       "en": "Main Courses",
       "ru": "Основные блюда",
       "tr": "Ana Yemekler",
-      "de": "Hauptgerichte"
+      "de": "Hauptgerichte",
+      "ky": "Негизги тамактар"
     },
     "icon": "🥩",
     "group": "your_selections",
@@ -465,13 +497,15 @@
           "en": "Grilled Salmon",
           "ru": "Лосось на гриле",
           "tr": "Izgara Somon",
-          "de": "Gegrillter Lachs"
+          "de": "Gegrillter Lachs",
+          "ky": "Грильде бышкан лосось"
         },
         "description": {
           "en": "Salmon fillet with herbs, mashed potatoes and seasonal vegetables.",
           "ru": "Филе лосося с травами, картофельное пюре и сезонные овощи.",
           "tr": "Otlu somon fileto, patates püresi ve mevsim sebzeleri.",
-          "de": "Lachsfilet mit Kräutern, Kartoffelpüree und Saisongemüse."
+          "de": "Lachsfilet mit Kräutern, Kartoffelpüree und Saisongemüse.",
+          "ky": "Көк чөп кошулган лосось филеси, картошка пюреси жана мезгилдик жашылчалар."
         },
         "price": 24,
         "image": "/images/menu/salmon.webp",
@@ -494,13 +528,15 @@
           "en": "Beef Steak with Fries",
           "ru": "Стейк из говядины с картофелем фри",
           "tr": "Patates Kızartmalı Dana Biftek",
-          "de": "Rindersteak mit Pommes"
+          "de": "Rindersteak mit Pommes",
+          "ky": "Фри картошкасы менен уй этинен стейк"
         },
         "description": {
           "en": "Beef steak with herb butter, fries and sauce.",
           "ru": "Стейк из говядины с травяным маслом, картофелем фри и соусом.",
           "tr": "Otlu tereyağı, patates kızartması ve sos eşliğinde dana biftek.",
-          "de": "Rindersteak mit Kräuterbutter, Pommes und Sauce."
+          "de": "Rindersteak mit Kräuterbutter, Pommes und Sauce.",
+          "ky": "Көк чөп кошулган май, фри картошкасы жана соус менен уй этинен стейк."
         },
         "price": 28,
         "image": "/images/menu/steak.webp",
@@ -522,13 +558,15 @@
           "en": "Lamb Chops",
           "ru": "Каре ягнёнка",
           "tr": "Kuzu Pirzola",
-          "de": "Lammkoteletts"
+          "de": "Lammkoteletts",
+          "ky": "Козу кабыргасы"
         },
         "description": {
           "en": "Pink-roasted lamb with creamy potatoes and rosemary.",
           "ru": "Ягнёнок средней прожарки с картофельным гратеном и розмарином.",
           "tr": "Kremalı patates ve biberiye eşliğinde kuzu pirzola.",
-          "de": "Rosa gebratenes Lamm mit cremigen Kartoffeln und Rosmarin."
+          "de": "Rosa gebratenes Lamm mit cremigen Kartoffeln und Rosmarin.",
+          "ky": "Орточо бышкан козу эти, каймактуу картошка жана розмарин."
         },
         "price": 29,
         "image": "/images/menu/lamb_chops.webp",
@@ -550,13 +588,15 @@
           "en": "Chicken Skewers with Rice",
           "ru": "Куриные шашлычки с рисом",
           "tr": "Pilavlı Tavuk Şiş",
-          "de": "Hähnchenspieße mit Reis"
+          "de": "Hähnchenspieße mit Reis",
+          "ky": "Күрүч менен тоок шашлыгы"
         },
         "description": {
           "en": "Marinated grilled chicken, spiced rice, salad and sauce.",
           "ru": "Маринованная курица на гриле, пряный рис, салат и соус.",
           "tr": "Marine edilmiş ızgara tavuk, baharatlı pilav, salata ve sos.",
-          "de": "Mariniertes Hähnchen vom Grill, Gewürzreis, Salat und Sauce."
+          "de": "Mariniertes Hähnchen vom Grill, Gewürzreis, Salat und Sauce.",
+          "ky": "Грильде бышкан маринаддалган тоок эти, татымалдуу күрүч, салат жана соус."
         },
         "price": 18,
         "image": "/images/menu/chicken_skewers.webp",
@@ -576,13 +616,15 @@
           "en": "Cheeseburger with Onion Rings",
           "ru": "Чизбургер с луковыми кольцами",
           "tr": "Soğan Halkalı Cheeseburger",
-          "de": "Cheeseburger mit Zwiebelringen"
+          "de": "Cheeseburger mit Zwiebelringen",
+          "ky": "Пияз шакекчелери кошулган чизбургер"
         },
         "description": {
           "en": "Beef patty, melted cheddar, crispy onion rings and a soft bun.",
           "ru": "Говяжья котлета, чеддер, хрустящие луковые кольца и мягкая булочка.",
           "tr": "Dana köfte, erimiş cheddar, çıtır soğan halkaları ve yumuşak ekmek.",
-          "de": "Rindfleisch-Patty, geschmolzener Cheddar, knusprige Zwiebelringe und weiches Brötchen."
+          "de": "Rindfleisch-Patty, geschmolzener Cheddar, knusprige Zwiebelringe und weiches Brötchen.",
+          "ky": "Уй этинен котлет, эриген чеддер, кытырак пияз шакекчелери жана жумшак тоголок нан."
         },
         "price": 16,
         "image": "/images/menu/burger.webp",
@@ -609,7 +651,8 @@
       "en": "Pizza & Pasta",
       "ru": "Пицца и паста",
       "tr": "Pizza ve Makarna",
-      "de": "Pizza & Pasta"
+      "de": "Pizza & Pasta",
+      "ky": "Пицца жана паста"
     },
     "icon": "🍕",
     "group": "your_selections",
@@ -621,13 +664,15 @@
           "en": "Pizza Margherita",
           "ru": "Пицца «Маргарита»",
           "tr": "Margherita Pizza",
-          "de": "Pizza Margherita"
+          "de": "Pizza Margherita",
+          "ky": "«Маргарита» пиццасы"
         },
         "description": {
           "en": "Tomato sauce, mozzarella and fresh basil.",
           "ru": "Томатный соус, моцарелла и свежий базилик.",
           "tr": "Domates sosu, mozzarella ve taze fesleğen.",
-          "de": "Tomatensauce, Mozzarella und frisches Basilikum."
+          "de": "Tomatensauce, Mozzarella und frisches Basilikum.",
+          "ky": "Помидор соусу, моцарелла жана жаңы райхан."
         },
         "price": 14,
         "image": "/images/menu/margherita.webp",
@@ -650,13 +695,15 @@
           "en": "Pizza Pepperoni",
           "ru": "Пицца «Пепперони»",
           "tr": "Pepperoni Pizza",
-          "de": "Pizza Pepperoni"
+          "de": "Pizza Pepperoni",
+          "ky": "«Пепперони» пиццасы"
         },
         "description": {
           "en": "Tomato sauce, mozzarella and spicy pepperoni.",
           "ru": "Томатный соус, моцарелла и острая пепперони.",
           "tr": "Domates sosu, mozzarella ve baharatlı pepperoni.",
-          "de": "Tomatensauce, Mozzarella und würzige Peperoniwurst."
+          "de": "Tomatensauce, Mozzarella und würzige Peperoniwurst.",
+          "ky": "Помидор соусу, моцарелла жана ачуу пепперони."
         },
         "price": 16,
         "image": "/images/menu/pepperoni.webp",
@@ -679,13 +726,15 @@
           "en": "Spaghetti Carbonara",
           "ru": "Спагетти карбонара",
           "tr": "Spagetti Carbonara",
-          "de": "Spaghetti Carbonara"
+          "de": "Spaghetti Carbonara",
+          "ky": "Карбонара спагеттиси"
         },
         "description": {
           "en": "Egg yolk, aged cheese, crispy bacon and black pepper.",
           "ru": "Яичный желток, выдержанный сыр, хрустящий бекон и чёрный перец.",
           "tr": "Yumurta sarısı, olgun peynir, çıtır bacon ve karabiber.",
-          "de": "Eigelb, gereifter Käse, knuspriger Speck und schwarzer Pfeffer."
+          "de": "Eigelb, gereifter Käse, knuspriger Speck und schwarzer Pfeffer.",
+          "ky": "Жумуртканын сарысы, жетилген сыр, кытырак бекон жана кара мурч."
         },
         "price": 15,
         "image": "/images/menu/carbonara.webp",
@@ -709,13 +758,15 @@
           "en": "Pumpkin Risotto",
           "ru": "Ризотто с тыквой",
           "tr": "Balkabaklı Risotto",
-          "de": "Kürbisrisotto"
+          "de": "Kürbisrisotto",
+          "ky": "Ашкабак кошулган ризотто"
         },
         "description": {
           "en": "Creamy arborio rice with pumpkin and parmesan.",
           "ru": "Сливочный рис арборио с тыквой и пармезаном.",
           "tr": "Balkabağı ve parmesanlı kremsi arborio pirinci.",
-          "de": "Cremiger Arborio-Reis mit Kürbis und Parmesan."
+          "de": "Cremiger Arborio-Reis mit Kürbis und Parmesan.",
+          "ky": "Ашкабак жана пармезан кошулган каймактуу арборио күрүчү."
         },
         "price": 15,
         "image": "/images/menu/risotto.webp",
@@ -739,7 +790,8 @@
       "en": "Desserts",
       "ru": "Десерты",
       "tr": "Tatlılar",
-      "de": "Desserts"
+      "de": "Desserts",
+      "ky": "Десерттер"
     },
     "icon": "🍰",
     "group": "your_selections",
@@ -751,13 +803,15 @@
           "en": "Pistachio Baklava",
           "ru": "Пахлава с фисташками",
           "tr": "Fıstıklı Baklava",
-          "de": "Pistazien-Baklava"
+          "de": "Pistazien-Baklava",
+          "ky": "Мисте кошулган пахлава"
         },
         "description": {
           "en": "Thin layers of pastry with nuts, syrup and pistachios.",
           "ru": "Тонкие слои теста с орехами, сиропом и фисташками.",
           "tr": "İnce yufka katları, kuruyemiş, şerbet ve Antep fıstığı.",
-          "de": "Dünne Teigschichten mit Nüssen, Sirup und Pistazien."
+          "de": "Dünne Teigschichten mit Nüssen, Sirup und Pistazien.",
+          "ky": "Жаңгак, шербет жана мисте кошулган жука камыр катмарлары."
         },
         "price": 8,
         "image": "/images/menu/baklava.webp",
@@ -781,13 +835,15 @@
           "en": "Tiramisu",
           "ru": "Тирамису",
           "tr": "Tiramisu",
-          "de": "Tiramisu"
+          "de": "Tiramisu",
+          "ky": "Тирамису"
         },
         "description": {
           "en": "Mascarpone cream, coffee-soaked biscuits and cocoa.",
           "ru": "Крем из маскарпоне, пропитанное кофе печенье и какао.",
           "tr": "Mascarpone kreması, kahveli bisküvi ve kakao.",
-          "de": "Mascarponecreme, in Kaffee getränkte Biskuits und Kakao."
+          "de": "Mascarponecreme, in Kaffee getränkte Biskuits und Kakao.",
+          "ky": "Маскарпоне креми, кофеге чыланган печенье жана какао."
         },
         "price": 9,
         "image": "/images/menu/tiramisu.webp",
@@ -811,13 +867,15 @@
           "en": "Cheesecake with Berries",
           "ru": "Чизкейк с ягодами",
           "tr": "Orman Meyveli Cheesecake",
-          "de": "Käsekuchen mit Beeren"
+          "de": "Käsekuchen mit Beeren",
+          "ky": "Мөмөлүү чизкейк"
         },
         "description": {
           "en": "Smooth cream cheese on a biscuit base with fresh berries.",
           "ru": "Нежный сливочный сыр на основе из печенья со свежими ягодами.",
           "tr": "Bisküvi tabanı üzerinde krem peynir ve taze meyveler.",
-          "de": "Zarter Frischkäse auf Keksboden mit frischen Beeren."
+          "de": "Zarter Frischkäse auf Keksboden mit frischen Beeren.",
+          "ky": "Печенье негизиндеги назик каймак сыры жана жаңы мөмөлөр."
         },
         "price": 9,
         "image": "/images/menu/cheesecake.webp",
@@ -841,13 +899,15 @@
           "en": "Chocolate Fondant",
           "ru": "Шоколадный фондан",
           "tr": "Çikolatalı Fondan",
-          "de": "Schokoladenfondant"
+          "de": "Schokoladenfondant",
+          "ky": "Шоколад фонданы"
         },
         "description": {
           "en": "Warm chocolate cake with a soft centre and vanilla ice cream.",
           "ru": "Тёплый шоколадный кекс с жидкой начинкой и ванильным мороженым.",
           "tr": "Akışkan dolgulu sıcak çikolatalı kek ve vanilyalı dondurma.",
-          "de": "Warmer Schokoladenkuchen mit weichem Kern und Vanilleeis."
+          "de": "Warmer Schokoladenkuchen mit weichem Kern und Vanilleeis.",
+          "ky": "Ичи суюк жылуу шоколад кекси жана ваниль балмуздагы."
         },
         "price": 10,
         "image": "/images/menu/lava_cake.webp",
@@ -871,13 +931,15 @@
           "en": "Ice Cream",
           "ru": "Мороженое",
           "tr": "Dondurma",
-          "de": "Eisbecher"
+          "de": "Eisbecher",
+          "ky": "Балмуздак"
         },
         "description": {
           "en": "Three scoops with chocolate, nuts and meringue.",
           "ru": "Три шарика с шоколадом, орехами и безе.",
           "tr": "Çikolata, kuruyemiş ve beze ile üç top dondurma.",
-          "de": "Drei Kugeln mit Schokolade, Nüssen und Baiser."
+          "de": "Drei Kugeln mit Schokolade, Nüssen und Baiser.",
+          "ky": "Шоколад, жаңгак жана безе кошулган үч шарик."
         },
         "price": 7,
         "image": "/images/menu/ice_cream.webp",
@@ -903,7 +965,8 @@
       "en": "Coffee & Tea",
       "ru": "Кофе и чай",
       "tr": "Kahve ve Çay",
-      "de": "Kaffee & Tee"
+      "de": "Kaffee & Tee",
+      "ky": "Кофе жана чай"
     },
     "icon": "☕",
     "group": "beverages",
@@ -915,13 +978,15 @@
           "en": "Espresso",
           "ru": "Эспрессо",
           "tr": "Espresso",
-          "de": "Espresso"
+          "de": "Espresso",
+          "ky": "Эспрессо"
         },
         "description": {
           "en": "Short, strong coffee with a golden crema.",
           "ru": "Крепкий кофе с золотистой пенкой.",
           "tr": "Altın rengi kremalı, kısa ve sert kahve.",
-          "de": "Kurzer, kräftiger Kaffee mit goldener Crema."
+          "de": "Kurzer, kräftiger Kaffee mit goldener Crema.",
+          "ky": "Алтын түстүү көбүгү бар кою кофе."
         },
         "price": 3,
         "image": "/images/menu/espresso.webp",
@@ -941,13 +1006,15 @@
           "en": "Cappuccino",
           "ru": "Капучино",
           "tr": "Cappuccino",
-          "de": "Cappuccino"
+          "de": "Cappuccino",
+          "ky": "Капучино"
         },
         "description": {
           "en": "Espresso with steamed milk, thick foam and cocoa.",
           "ru": "Эспрессо с молоком, плотной пенкой и какао.",
           "tr": "Espresso, buharla ısıtılmış süt, yoğun köpük ve kakao.",
-          "de": "Espresso mit Milch, festem Schaum und Kakao."
+          "de": "Espresso mit Milch, festem Schaum und Kakao.",
+          "ky": "Сүт, кою көбүк жана какао кошулган эспрессо."
         },
         "price": 4.5,
         "image": "/images/menu/cappuccino.webp",
@@ -969,13 +1036,15 @@
           "en": "Caffè Latte",
           "ru": "Латте",
           "tr": "Latte",
-          "de": "Caffè Latte"
+          "de": "Caffè Latte",
+          "ky": "Латте"
         },
         "description": {
           "en": "Espresso with plenty of silky steamed milk.",
           "ru": "Эспрессо с большим количеством шелковистого молока.",
           "tr": "Espresso ve bol ipeksi süt.",
-          "de": "Espresso mit viel samtiger Milch."
+          "de": "Espresso mit viel samtiger Milch.",
+          "ky": "Жылуу жумшак сүтү мол эспрессо."
         },
         "price": 5,
         "image": "/images/menu/latte.webp",
@@ -997,13 +1066,15 @@
           "en": "Turkish Coffee on Sand",
           "ru": "Кофе по-турецки на песке",
           "tr": "Kumda Türk Kahvesi",
-          "de": "Türkischer Kaffee auf Sand"
+          "de": "Türkischer Kaffee auf Sand",
+          "ky": "Кумга бышкан түрк кофеси"
         },
         "description": {
           "en": "Slowly brewed in a copper cezve on hot sand.",
           "ru": "Медленно варится в медной джезве на горячем песке.",
           "tr": "Bakır cezvede, sıcak kumda ağır ağır pişirilir.",
-          "de": "Langsam im Kupferkännchen auf heißem Sand gebrüht."
+          "de": "Langsam im Kupferkännchen auf heißem Sand gebrüht.",
+          "ky": "Жез жезведе, ысык кумда акырын бышырылат."
         },
         "price": 4,
         "image": "/images/menu/turkish_coffee.webp",
@@ -1023,13 +1094,15 @@
           "en": "Turkish Tea",
           "ru": "Турецкий чай",
           "tr": "Türk Çayı",
-          "de": "Türkischer Tee"
+          "de": "Türkischer Tee",
+          "ky": "Түрк чайы"
         },
         "description": {
           "en": "Black tea served in a traditional tulip glass.",
           "ru": "Чёрный чай в традиционном стакане-тюльпане.",
           "tr": "Geleneksel ince belli bardakta siyah çay.",
-          "de": "Schwarztee im traditionellen Tulpenglas."
+          "de": "Schwarztee im traditionellen Tulpenglas.",
+          "ky": "Салттуу ичке белдүү стакандагы кара чай."
         },
         "price": 2.5,
         "image": "/images/menu/turkish_tea.webp",
@@ -1049,13 +1122,15 @@
           "en": "Mint Tea",
           "ru": "Мятный чай",
           "tr": "Nane Çayı",
-          "de": "Minztee"
+          "de": "Minztee",
+          "ky": "Жалбыз чайы"
         },
         "description": {
           "en": "A pot of herbal tea with fresh mint.",
           "ru": "Чайник травяного чая со свежей мятой.",
           "tr": "Taze naneli bitki çayı, demlikte servis edilir.",
-          "de": "Ein Kännchen Kräutertee mit frischer Minze."
+          "de": "Ein Kännchen Kräutertee mit frischer Minze.",
+          "ky": "Жаңы жалбыз кошулган чөп чайы, чайнек менен берилет."
         },
         "price": 4,
         "image": "/images/menu/mint_tea.webp",
@@ -1077,7 +1152,8 @@
       "en": "Soft Drinks",
       "ru": "Прохладительные напитки",
       "tr": "Soğuk İçecekler",
-      "de": "Alkoholfreie Getränke"
+      "de": "Alkoholfreie Getränke",
+      "ky": "Алкоголсуз суусундуктар"
     },
     "icon": "🍹",
     "group": "beverages",
@@ -1089,13 +1165,15 @@
           "en": "Fresh Orange Juice",
           "ru": "Свежевыжатый апельсиновый сок",
           "tr": "Taze Portakal Suyu",
-          "de": "Frischer Orangensaft"
+          "de": "Frischer Orangensaft",
+          "ky": "Жаңы сыгылган апельсин ширеси"
         },
         "description": {
           "en": "Squeezed to order.",
           "ru": "Выжимаем сразу после заказа.",
           "tr": "Sipariş üzerine sıkılır.",
-          "de": "Frisch gepresst auf Bestellung."
+          "de": "Frisch gepresst auf Bestellung.",
+          "ky": "Буйрутма бергенден кийин дароо сыгабыз."
         },
         "price": 6,
         "image": "/images/menu/orange_juice.webp",
@@ -1115,13 +1193,15 @@
           "en": "Homemade Lemonade",
           "ru": "Домашний лимонад",
           "tr": "Ev Yapımı Limonata",
-          "de": "Hausgemachte Limonade"
+          "de": "Hausgemachte Limonade",
+          "ky": "Үйдө жасалган лимонад"
         },
         "description": {
           "en": "Lemon juice, mint and ice.",
           "ru": "Лимонный сок, мята и лёд.",
           "tr": "Limon suyu, nane ve buz.",
-          "de": "Zitronensaft, Minze und Eis."
+          "de": "Zitronensaft, Minze und Eis.",
+          "ky": "Лимон ширеси, жалбыз жана муз."
         },
         "price": 5,
         "image": "/images/menu/lemonade.webp",
@@ -1141,13 +1221,15 @@
           "en": "Berry Smoothie",
           "ru": "Ягодный смузи",
           "tr": "Orman Meyveli Smoothie",
-          "de": "Beeren-Smoothie"
+          "de": "Beeren-Smoothie",
+          "ky": "Мөмөлүү смузи"
         },
         "description": {
           "en": "Blended strawberries, raspberries and crushed ice.",
           "ru": "Взбитые клубника, малина и колотый лёд.",
           "tr": "Çilek, ahududu ve kırılmış buz.",
-          "de": "Erdbeeren, Himbeeren und Crushed Ice."
+          "de": "Erdbeeren, Himbeeren und Crushed Ice.",
+          "ky": "Кулпунай, малина жана майдаланган муз."
         },
         "price": 7,
         "image": "/images/menu/smoothie.webp",
@@ -1167,13 +1249,15 @@
           "en": "Mineral Water",
           "ru": "Минеральная вода",
           "tr": "Maden Suyu",
-          "de": "Mineralwasser"
+          "de": "Mineralwasser",
+          "ky": "Минералдык суу"
         },
         "description": {
           "en": "Still or sparkling.",
           "ru": "Без газа или с газом.",
           "tr": "Sade veya gazlı.",
-          "de": "Still oder mit Kohlensäure."
+          "de": "Still oder mit Kohlensäure.",
+          "ky": "Газдуу же газсыз."
         },
         "price": 3,
         "image": "/images/menu/mineral_water.webp",
@@ -1195,7 +1279,8 @@
       "en": "Bar",
       "ru": "Бар",
       "tr": "Bar",
-      "de": "Bar"
+      "de": "Bar",
+      "ky": "Бар"
     },
     "icon": "🍷",
     "group": "beverages",
@@ -1207,13 +1292,15 @@
           "en": "Aperol Spritz",
           "ru": "Апероль шприц",
           "tr": "Aperol Spritz",
-          "de": "Aperol Spritz"
+          "de": "Aperol Spritz",
+          "ky": "Апероль шприц"
         },
         "description": {
           "en": "Aperol, prosecco, soda and orange.",
           "ru": "Апероль, просекко, содовая и апельсин.",
           "tr": "Aperol, prosecco, soda ve portakal.",
-          "de": "Aperol, Prosecco, Soda und Orange."
+          "de": "Aperol, Prosecco, Soda und Orange.",
+          "ky": "Апероль, просекко, газдуу суу жана апельсин."
         },
         "price": 11,
         "image": "/images/menu/aperol.webp",
@@ -1233,13 +1320,15 @@
           "en": "Mojito",
           "ru": "Мохито",
           "tr": "Mojito",
-          "de": "Mojito"
+          "de": "Mojito",
+          "ky": "Мохито"
         },
         "description": {
           "en": "White rum, lime, mint, sugar and soda.",
           "ru": "Белый ром, лайм, мята, сахар и содовая.",
           "tr": "Beyaz rom, misket limonu, nane, şeker ve soda.",
-          "de": "Weißer Rum, Limette, Minze, Zucker und Soda."
+          "de": "Weißer Rum, Limette, Minze, Zucker und Soda.",
+          "ky": "Ак ром, лайм, жалбыз, шекер жана газдуу суу."
         },
         "price": 11,
         "image": "/images/menu/mojito.webp",
@@ -1259,13 +1348,15 @@
           "en": "Gin & Tonic",
           "ru": "Джин-тоник",
           "tr": "Cin Tonik",
-          "de": "Gin Tonic"
+          "de": "Gin Tonic",
+          "ky": "Джин-тоник"
         },
         "description": {
           "en": "Dry gin, tonic water, lime and ice.",
           "ru": "Сухой джин, тоник, лайм и лёд.",
           "tr": "Cin, tonik, misket limonu ve buz.",
-          "de": "Dry Gin, Tonic Water, Limette und Eis."
+          "de": "Dry Gin, Tonic Water, Limette und Eis.",
+          "ky": "Кургак джин, тоник, лайм жана муз."
         },
         "price": 10,
         "image": "/images/menu/gin_tonic.webp",
@@ -1285,13 +1376,15 @@
           "en": "Red Wine, glass",
           "ru": "Красное вино, бокал",
           "tr": "Kırmızı Şarap, kadeh",
-          "de": "Rotwein, Glas"
+          "de": "Rotwein, Glas",
+          "ky": "Кызыл шарап, бокал"
         },
         "description": {
           "en": "House red wine, dry.",
           "ru": "Домашнее красное вино, сухое.",
           "tr": "Sek ev şarabı.",
-          "de": "Roter Hauswein, trocken."
+          "de": "Roter Hauswein, trocken.",
+          "ky": "Үйдүн кызыл шарабы, кургак."
         },
         "price": 9,
         "image": "/images/menu/red_wine.webp",
@@ -1311,13 +1404,15 @@
           "en": "White Wine, glass",
           "ru": "Белое вино, бокал",
           "tr": "Beyaz Şarap, kadeh",
-          "de": "Weißwein, Glas"
+          "de": "Weißwein, Glas",
+          "ky": "Ак шарап, бокал"
         },
         "description": {
           "en": "House white wine, dry, served chilled.",
           "ru": "Домашнее белое вино, сухое, подаётся охлаждённым.",
           "tr": "Soğuk servis edilen sek ev şarabı.",
-          "de": "Weißer Hauswein, trocken, gekühlt serviert."
+          "de": "Weißer Hauswein, trocken, gekühlt serviert.",
+          "ky": "Үйдүн ак шарабы, кургак, муздак берилет."
         },
         "price": 9,
         "image": "/images/menu/white_wine.webp",
@@ -1337,13 +1432,15 @@
           "en": "Draught Beer",
           "ru": "Разливное пиво",
           "tr": "Fıçı Bira",
-          "de": "Bier vom Fass"
+          "de": "Bier vom Fass",
+          "ky": "Куюлма сыра"
         },
         "description": {
           "en": "Cold lager, served with pretzels.",
           "ru": "Холодный лагер, подаётся с крендельками.",
           "tr": "Tuzlu krakerle servis edilen soğuk lager.",
-          "de": "Kühles Lagerbier, serviert mit Salzbrezeln."
+          "de": "Kühles Lagerbier, serviert mit Salzbrezeln.",
+          "ky": "Муздак лагер, туздуу печенье менен берилет."
         },
         "price": 6,
         "image": "/images/menu/beer.webp",

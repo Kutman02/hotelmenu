@@ -7,6 +7,7 @@ export const LANGUAGE_META: Record<Language, { flag: string; label: string }> = 
   ru: { flag: '🇷🇺', label: 'Русский' },
   tr: { flag: '🇹🇷', label: 'Türkçe' },
   de: { flag: '🇩🇪', label: 'Deutsch' },
+  ky: { flag: '🇰🇬', label: 'Кыргызча' },
 };
 
 export const LANGUAGES = Object.keys(LANGUAGE_META) as Language[];

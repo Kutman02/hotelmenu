@@ -54,7 +54,7 @@ export function ItemDetailsModal({
   if (selectedItem.calories) {
     facts.push({
       label: HOME_PAGE_TEXT.calories[currentLanguage],
-      value: `${selectedItem.calories} ${currentLanguage === 'ru' ? 'ккал' : 'kcal'}`,
+      value: `${selectedItem.calories} ${currentLanguage === 'ru' || currentLanguage === 'ky' ? 'ккал' : 'kcal'}`,
     });
   }
   if (selectedItem.spicy) {

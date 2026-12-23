@@ -5,7 +5,7 @@
 /**
  * Supported languages
  */
-export type Language = 'en' | 'ru' | 'tr' | 'de';
+export type Language = 'en' | 'ru' | 'tr' | 'de' | 'ky';
 
 /**
  * Allergen information
@@ -25,6 +25,7 @@ export interface FieldTranslations {
   ru?: string;
   tr?: string;
   de?: string;
+  ky?: string;
 }
 
 /**

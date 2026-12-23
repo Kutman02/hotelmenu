@@ -6,7 +6,7 @@ A multilingual digital menu for hotel restaurants. Guests scan a QR code, browse
 
 ## Features
 
-- Four languages: English, Russian, Turkish and German. The choice is remembered on the device.
+- Five languages: English, Russian, Turkish, German and Kyrgyz. The choice is remembered on the device.
 - 44 dishes and drinks in 9 categories, each with a photo, price and portion size.
 - Dish details with calories, allergens, spiciness and vegetarian or vegan labels.
 - Compact, mobile-first layout with sticky category tabs and swipe-to-close sheets.

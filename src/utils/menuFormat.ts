@@ -15,12 +15,12 @@ export const formatPrice = (price: number, currency: string, language: Language)
   }).format(price);
 
 const PORTION_UNITS: Record<string, Partial<Record<Language, string>>> = {
-  g: { ru: 'г' },
-  ml: { ru: 'мл' },
-  cm: { ru: 'см' },
-  pcs: { ru: 'шт.', tr: 'adet', de: 'Stück' },
-  'pers.': { ru: 'чел.', tr: 'kişilik', de: 'Pers.' },
-  scoops: { ru: 'шарика', tr: 'top', de: 'Kugeln' },
+  g: { ru: 'г', ky: 'г' },
+  ml: { ru: 'мл', ky: 'мл' },
+  cm: { ru: 'см', ky: 'см' },
+  pcs: { ru: 'шт.', tr: 'adet', de: 'Stück', ky: 'даана' },
+  'pers.': { ru: 'чел.', tr: 'kişilik', de: 'Pers.', ky: 'киши' },
+  scoops: { ru: 'шарика', tr: 'top', de: 'Kugeln', ky: 'шарик' },
 };
 
 /** Translates the unit of a portion such as "300 g"; unknown units stay as written. */
