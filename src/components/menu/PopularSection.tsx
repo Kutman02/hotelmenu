@@ -5,21 +5,24 @@ import type { MenuItem, Language } from '../../types/menu';
 export interface PopularSectionProps {
   items: MenuItem[];
   language: Language;
+  currency: string;
   onItemClick?: (item: MenuItem) => void;
 }
 
 export const PopularSection = memo(function PopularSection({
   items,
   language,
+  currency,
   onItemClick,
 }: PopularSectionProps) {
   if (items.length === 0) return null;
   const labels = {
-    title: { en: 'Most Popular', ru: 'Популярные блюда', tr: 'En Populerler' },
+    title: { en: 'Most Popular', ru: 'Популярные блюда', tr: 'En Popülerler', de: 'Beliebt' },
     subtitle: {
       en: "Guest favorites you shouldn't miss",
       ru: 'Часто выбирают гости',
-      tr: 'Misafirlerin en cok sectigi urunler',
+      tr: 'Misafirlerin en çok seçtiği ürünler',
+      de: 'Von unseren Gästen am häufigsten gewählt',
     },
   } as const;
 
@@ -48,6 +51,7 @@ export const PopularSection = memo(function PopularSection({
             key={item.id}
             item={item}
             language={language}
+            currency={currency}
             onClick={onItemClick}
             isPopular={true}
           />

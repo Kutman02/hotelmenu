@@ -1,0 +1,90 @@
+[
+  {
+    "id": "gluten",
+    "name": "Gluten",
+    "displayName": {
+      "en": "Gluten",
+      "ru": "Глютен",
+      "tr": "Gluten",
+      "de": "Gluten"
+    },
+    "icon": "🌾"
+  },
+  {
+    "id": "dairy",
+    "name": "Dairy",
+    "displayName": {
+      "en": "Dairy",
+      "ru": "Молочные продукты",
+      "tr": "Süt ürünleri",
+      "de": "Milchprodukte"
+    },
+    "icon": "🥛"
+  },
+  {
+    "id": "nuts",
+    "name": "Tree nuts",
+    "displayName": {
+      "en": "Tree nuts",
+      "ru": "Орехи",
+      "tr": "Sert kabuklu yemişler",
+      "de": "Schalenfrüchte"
+    },
+    "icon": "🌰"
+  },
+  {
+    "id": "eggs",
+    "name": "Eggs",
+    "displayName": {
+      "en": "Eggs",
+      "ru": "Яйца",
+      "tr": "Yumurta",
+      "de": "Eier"
+    },
+    "icon": "🥚"
+  },
+  {
+    "id": "fish",
+    "name": "Fish",
+    "displayName": {
+      "en": "Fish",
+      "ru": "Рыба",
+      "tr": "Balık",
+      "de": "Fisch"
+    },
+    "icon": "🐟"
+  },
+  {
+    "id": "sesame",
+    "name": "Sesame",
+    "displayName": {
+      "en": "Sesame",
+      "ru": "Кунжут",
+      "tr": "Susam",
+      "de": "Sesam"
+    },
+    "icon": "🫓"
+  },
+  {
+    "id": "peanuts",
+    "name": "Peanuts",
+    "displayName": {
+      "en": "Peanuts",
+      "ru": "Арахис",
+      "tr": "Yer fıstığı",
+      "de": "Erdnüsse"
+    },
+    "icon": "🥜"
+  },
+  {
+    "id": "soy",
+    "name": "Soy",
+    "displayName": {
+      "en": "Soy",
+      "ru": "Соя",
+      "tr": "Soya",
+      "de": "Soja"
+    },
+    "icon": "🫘"
+  }
+]

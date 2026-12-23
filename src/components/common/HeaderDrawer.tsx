@@ -1,11 +1,10 @@
 import type { TouchEventHandler } from 'react';
+import { LANGUAGE_META, LANGUAGES } from '../../constants/languages';
 import type { Language, RestaurantConfig } from '../../types/menu';
 import {
   cuisineSectionTitle,
   drawerTitle,
-  languageLabels,
   languageSectionTitle,
-  LANGUAGE_OPTIONS,
   swipeToCloseHint,
 } from './Header.constants';
 
@@ -94,7 +93,7 @@ export function HeaderDrawer({
             {languageSectionTitle[currentLanguage]}
           </p>
           <div className="flex flex-wrap gap-2">
-            {LANGUAGE_OPTIONS.map((language) => (
+            {LANGUAGES.map((language) => (
               <button
                 key={language}
                 type="button"
@@ -105,7 +104,7 @@ export function HeaderDrawer({
                     : 'border-emerald-100 bg-white text-emerald-800 hover:border-emerald-200 hover:bg-emerald-50/70'
                 }`}
               >
-                {languageLabels[language]}
+                {LANGUAGE_META[language].flag} {LANGUAGE_META[language].label}
               </button>
             ))}
           </div>

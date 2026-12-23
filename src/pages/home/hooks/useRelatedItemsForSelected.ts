@@ -50,6 +50,7 @@ export function useRelatedItemsForSelected({
           en: includedItem.en || localizedText,
           ru: includedItem.ru || includedItem.en || localizedText,
           tr: includedItem.tr || includedItem.en || localizedText,
+          de: includedItem.de || includedItem.en || localizedText,
         },
         price: 0,
         image: selectedItem.image,

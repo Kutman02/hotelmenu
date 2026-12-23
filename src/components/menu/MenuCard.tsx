@@ -1,5 +1,6 @@
 import { memo } from 'react';
 import type { MenuItem, Language } from '../../types/menu';
+import { formatPortion, formatPrice, getItemName } from '../../utils/menuFormat';
 import fallbackDishImage from '../../assets/zag.png';
 
 const FALLBACK_MENU_IMAGE = fallbackDishImage;
@@ -7,6 +8,7 @@ const FALLBACK_MENU_IMAGE = fallbackDishImage;
 export interface MenuCardProps {
   item: MenuItem;
   language: Language;
+  currency: string;
   onClick?: (item: MenuItem) => void;
   isPopular?: boolean;
 }
@@ -14,20 +16,24 @@ export interface MenuCardProps {
 export const MenuCard = memo(function MenuCard({
   item,
   language,
+  currency,
   onClick,
   isPopular = false,
 }: MenuCardProps) {
+  const name = getItemName(item, language);
   const description = item.description[language] || item.description.en || '';
-  const imageSrc = item.image?.trim() ? item.image : FALLBACK_MENU_IMAGE;
+  const imageSrc = item.thumbnail?.trim() || item.image?.trim() || FALLBACK_MENU_IMAGE;
   const labels = {
-    popular: { en: 'Popular', ru: 'Популярное', tr: 'Populer' },
-    notAvailable: { en: 'Not Available', ru: 'Недоступно', tr: 'Mevcut Degil' },
+    popular: { en: 'Popular', ru: 'Популярное', tr: 'Popüler', de: 'Beliebt' },
+    notAvailable: { en: 'Not Available', ru: 'Недоступно', tr: 'Mevcut Değil', de: 'Nicht verfügbar' },
+    complimentary: { en: 'Free', ru: 'Бесплатно', tr: 'Ücretsiz', de: 'Gratis' },
   } as const;
 
   return (
-    <div
+    <button
+      type="button"
       onClick={() => onClick?.(item)}
-      className={`group relative flex cursor-pointer items-stretch gap-1.5 rounded-2xl border border-emerald-200/70 bg-linear-to-br from-white via-emerald-50/70 to-emerald-100/60 p-1.5 shadow-[0_6px_16px_rgba(6,78,59,0.10)] transition-all duration-220 hover:-translate-y-0.5 hover:border-emerald-300 hover:shadow-[0_12px_24px_rgba(6,78,59,0.16)] active:scale-[0.995] ${
+      className={`group relative flex w-full cursor-pointer items-stretch gap-2.5 text-left rounded-2xl border border-emerald-200/70 bg-linear-to-br from-white via-emerald-50/70 to-emerald-100/60 p-1.5 shadow-[0_6px_16px_rgba(6,78,59,0.10)] transition-all duration-220 hover:-translate-y-0.5 hover:border-emerald-300 hover:shadow-[0_12px_24px_rgba(6,78,59,0.16)] active:scale-[0.995] ${
         isPopular ? 'ring-2 ring-emerald-200/90 border-emerald-300' : ''
       }`}
     >
@@ -42,7 +48,7 @@ export const MenuCard = memo(function MenuCard({
       <div className="relative h-16 w-16 shrink-0 overflow-hidden rounded-xl bg-emerald-100/70 ring-1 ring-emerald-300/70 sm:h-[72px] sm:w-[72px]">
         <img
           src={imageSrc}
-          alt={item.name}
+          alt=""
           loading="lazy"
           decoding="async"
           fetchPriority="low"
@@ -65,18 +71,27 @@ export const MenuCard = memo(function MenuCard({
       </div>
 
       {/* Content */}
-      <div className="min-w-0 grow">
-        {/* Name */}
-        <h3 className="mb-0.5 line-clamp-2 text-[14px] leading-tight font-semibold text-emerald-950 transition-colors duration-200 group-hover:text-emerald-900 sm:text-[15px]">
-          {item.name}
-        </h3>
+      <div className="flex min-w-0 grow flex-col justify-center pr-1">
+        <div className="flex items-baseline justify-between gap-2">
+          <h3 className="line-clamp-2 text-[14px] leading-tight font-semibold text-emerald-950 sm:text-[15px]">
+            {name}
+          </h3>
+          <span className="shrink-0 text-[14px] font-bold whitespace-nowrap text-emerald-800 tabular-nums sm:text-[15px]">
+            {item.isComplimentary
+              ? labels.complimentary[language]
+              : formatPrice(item.price, currency, language)}
+          </span>
+        </div>
 
-        {/* Description */}
-        <p className="line-clamp-2 text-[12px] leading-snug text-slate-600 sm:text-[13px]">
-          {description}
+        <p className="mt-0.5 line-clamp-2 text-[12px] leading-snug text-slate-600">{description}</p>
+
+        <p className="mt-0.5 flex items-center gap-1.5 text-[11px] text-slate-500">
+          {item.portion && <span>{formatPortion(item.portion, language)}</span>}
+          {(item.vegan || item.vegetarian) && <span aria-hidden>{item.vegan ? '🌿' : '🌱'}</span>}
+          {!!item.spicy && <span aria-hidden>{'🌶️'.repeat(item.spicy)}</span>}
         </p>
       </div>
-    </div>
+    </button>
   );
 });
 

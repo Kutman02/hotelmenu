@@ -1,3 +1,4 @@
+import { LANGUAGE_META, LANGUAGES } from '../../constants/languages';
 import type { Language } from '../../types/menu';
 
 export interface LanguageSwitcherProps {
@@ -11,22 +12,9 @@ export function LanguageSwitcher({
   onLanguageChange,
   className = '',
 }: LanguageSwitcherProps) {
-  const languages: Language[] = ['en', 'ru', 'tr'];
-  const languageNames = {
-    en: '🇬🇧 EN',
-    ru: '🇷🇺 РУ',
-    tr: '🇹🇷 TR',
-  };
-
-  const languageFull = {
-    en: '🇬🇧 English',
-    ru: '🇷🇺 Русский',
-    tr: '🇹🇷 Türkçe',
-  };
-
   return (
     <div className={`flex gap-2 ${className}`}>
-      {languages.map((lang) => (
+      {LANGUAGES.map((lang) => (
         <button
           key={lang}
           onClick={() => onLanguageChange(lang)}
@@ -35,9 +23,9 @@ export function LanguageSwitcher({
               ? 'bg-purple-600 text-white shadow-md'
               : 'bg-gray-200 text-gray-700 hover:bg-gray-300'
           }`}
-          title={languageFull[lang]}
+          title={LANGUAGE_META[lang].label}
         >
-          {languageNames[lang]}
+          {LANGUAGE_META[lang].flag} {lang.toUpperCase()}
         </button>
       ))}
     </div>

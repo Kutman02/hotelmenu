@@ -128,15 +128,15 @@ const createAdminFileSyncPlugin = (): Plugin => {
           const supportedLanguagesPath = path.resolve(projectRoot, 'src/data/supportedLanguages.json')
           const restaurantInfoPath = path.resolve(
             projectRoot,
-            'src/data/restaurants/breakfast/info.json'
+            'src/data/restaurants/main/info.json'
           )
           const allergensPath = path.resolve(
             projectRoot,
-            'src/data/restaurants/breakfast/allergens.json'
+            'src/data/restaurants/main/allergens.json'
           )
           const categoriesPath = path.resolve(
             projectRoot,
-            'src/data/restaurants/breakfast/categories.json'
+            'src/data/restaurants/main/categories.json'
           )
           const menuSnapshotPath = path.resolve(projectRoot, 'src/data/menu.json')
 

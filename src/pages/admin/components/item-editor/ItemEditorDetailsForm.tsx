@@ -6,6 +6,7 @@ interface ItemEditorDetailsFormProps {
   canEdit: boolean;
   supportedLanguages: Language[];
   onPatchDraft: (patch: Partial<MenuItem>) => void;
+  onSetItemName: (lang: Language, value: string) => void;
   onSetItemDescription: (lang: Language, value: string) => void;
   onToggleItemAllergen: (allergenId: string) => void;
   onSetIncludedItemIdsFromText: (value: string) => void;
@@ -101,24 +102,41 @@ function ItemAllergens({
   );
 }
 
-function ItemDescriptions({
+function ItemTranslations({
   draft,
   supportedLanguages,
   canEdit,
+  onSetItemName,
   onSetItemDescription,
-}: Pick<ItemEditorDetailsFormProps, 'draft' | 'supportedLanguages' | 'canEdit' | 'onSetItemDescription'>) {
+}: Pick<
+  ItemEditorDetailsFormProps,
+  'draft' | 'supportedLanguages' | 'canEdit' | 'onSetItemName' | 'onSetItemDescription'
+>) {
   return (
     <div className="grid grid-cols-1 gap-3">
       {supportedLanguages.map((lang) => (
-        <label key={lang} className="text-sm">
-          <span className="mb-1 block font-medium text-slate-700">Описание {lang.toUpperCase()}</span>
-          <textarea
-            value={draft.description[lang] ?? ''}
-            disabled={!canEdit}
-            onChange={(e) => onSetItemDescription(lang, e.target.value)}
-            className="h-24 w-full rounded-lg border border-slate-300 p-2 outline-none focus:border-slate-500 disabled:bg-slate-100"
-          />
-        </label>
+        <div key={lang} className="space-y-2 text-sm">
+          <label className="block">
+            <span className="mb-1 block font-medium text-slate-700">
+              Название {lang.toUpperCase()}
+            </span>
+            <input
+              value={draft.displayName?.[lang] ?? ''}
+              disabled={!canEdit}
+              onChange={(e) => onSetItemName(lang, e.target.value)}
+              className="h-10 w-full rounded-lg border border-slate-300 px-3 outline-none focus:border-slate-500 disabled:bg-slate-100"
+            />
+          </label>
+          <label className="block">
+            <span className="mb-1 block font-medium text-slate-700">Описание {lang.toUpperCase()}</span>
+            <textarea
+              value={draft.description[lang] ?? ''}
+              disabled={!canEdit}
+              onChange={(e) => onSetItemDescription(lang, e.target.value)}
+              className="h-24 w-full rounded-lg border border-slate-300 p-2 outline-none focus:border-slate-500 disabled:bg-slate-100"
+            />
+          </label>
+        </div>
       ))}
     </div>
   );
@@ -130,6 +148,7 @@ export function ItemEditorDetailsForm({
   canEdit,
   supportedLanguages,
   onPatchDraft,
+  onSetItemName,
   onSetItemDescription,
   onToggleItemAllergen,
   onSetIncludedItemIdsFromText,
@@ -231,10 +250,11 @@ export function ItemEditorDetailsForm({
         onToggleItemAllergen={onToggleItemAllergen}
       />
 
-      <ItemDescriptions
+      <ItemTranslations
         draft={draft}
         supportedLanguages={supportedLanguages}
         canEdit={canEdit}
+        onSetItemName={onSetItemName}
         onSetItemDescription={onSetItemDescription}
       />
     </section>

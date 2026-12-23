@@ -29,7 +29,7 @@ import type { SaveMenuDataResult } from './data/types';
 
 /**
  * Data Service для работы с меню ресторана
- * Все данные загружаются из menu.json
+ * Все данные загружаются из data/restaurants/main
  * Сервис предоставляет типизированные методы доступа к данным
  */
 class DataService {

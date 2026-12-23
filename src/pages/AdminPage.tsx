@@ -87,6 +87,7 @@ export function AdminPage() {
 
   const {
     patchItemDraft,
+    setItemName,
     setItemDescription,
     toggleItemAllergen,
     setIncludedItemIdsFromText,
@@ -254,6 +255,7 @@ export function AdminPage() {
         supportedLanguages={supportedLanguages}
         onClose={() => setItemEditor(null)}
         onPatchDraft={patchItemDraft}
+        onSetItemName={setItemName}
         onSetItemDescription={setItemDescription}
         onToggleItemAllergen={toggleItemAllergen}
         onSetIncludedItemIdsFromText={setIncludedItemIdsFromText}

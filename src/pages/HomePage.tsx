@@ -17,7 +17,7 @@ import { usePreferredLanguage } from './home/hooks/usePreferredLanguage';
 import { useRelatedItemsForSelected } from './home/hooks/useRelatedItemsForSelected';
 import { usePerformanceMode } from '../hooks/usePerformanceMode';
 
-const RESTAURANT_ID = 'breakfast_place';
+const RESTAURANT_ID = 'main_restaurant';
 
 export function HomePage() {
   const { scrollBehavior } = usePerformanceMode();
@@ -93,7 +93,7 @@ export function HomePage() {
         onLanguageChange={setCurrentLanguage}
       />
 
-      <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-2 pb-8 sm:pt-4 sm:pb-12">
+      <main className="-mt-15 sm:-mt-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-2 pb-8 sm:pt-4 sm:pb-12">
         {navigationCategories.length > 0 && (
           <CategoryTabs
             categories={navigationCategories}
@@ -108,13 +108,15 @@ export function HomePage() {
         <ServedToTableSection
           items={servedToTableItems}
           language={currentLanguage}
+          currency={restaurant.settings.currency}
           onItemClick={openItemDetails}
         />
 
         <MenuCategoryGroupSection
-          title={HOME_PAGE_TEXT.yourSelectionsTitle[currentLanguage]}
+          title={HOME_PAGE_TEXT.foodTitle[currentLanguage]}
           categories={yourSelectionCategories}
           language={currentLanguage}
+          currency={restaurant.settings.currency}
           onItemClick={openItemDetails}
         />
 
@@ -122,6 +124,7 @@ export function HomePage() {
           title={HOME_PAGE_TEXT.beveragesTitle[currentLanguage]}
           categories={beverageCategories}
           language={currentLanguage}
+          currency={restaurant.settings.currency}
           onItemClick={openItemDetails}
         />
 
@@ -131,6 +134,7 @@ export function HomePage() {
 
         <ItemDetailsModal
           selectedItem={selectedItem}
+          restaurant={restaurant}
           currentLanguage={currentLanguage}
           relatedItems={relatedItemsForSelected}
           modalBodyRef={modalBodyRef}

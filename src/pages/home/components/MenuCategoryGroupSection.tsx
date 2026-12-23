@@ -6,6 +6,7 @@ interface MenuCategoryGroupSectionProps {
   title: string;
   categories: MenuCategoryType[];
   language: Language;
+  currency: string;
   onItemClick: (item: MenuItem) => void;
 }
 
@@ -13,6 +14,7 @@ export const MenuCategoryGroupSection = memo(function MenuCategoryGroupSection({
   title,
   categories,
   language,
+  currency,
   onItemClick,
 }: MenuCategoryGroupSectionProps) {
   if (!categories.length) return null;
@@ -31,6 +33,7 @@ export const MenuCategoryGroupSection = memo(function MenuCategoryGroupSection({
           key={category.id}
           category={category}
           language={language}
+          currency={currency}
           onItemClick={onItemClick}
         />
       ))}

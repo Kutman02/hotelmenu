@@ -1,5 +1,5 @@
 import type { Language } from '../../types/menu';
-import { languageFlags } from './Header.constants';
+import { LANGUAGE_META } from '../../constants/languages';
 
 interface HeaderMenuButtonProps {
   currentLanguage: Language;
@@ -58,7 +58,7 @@ export function HeaderMenuButton({
             : 'border-[#d8dfcd] ring-[#e7eedb]'
         }`}
       >
-        {languageFlags[currentLanguage]}
+        {LANGUAGE_META[currentLanguage].flag}
       </span>
     </button>
   );

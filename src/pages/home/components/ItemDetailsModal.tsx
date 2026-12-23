@@ -1,11 +1,13 @@
 import type { MutableRefObject, TouchEvent } from 'react';
-import type { Language, MenuItem } from '../../../types/menu';
+import type { Language, MenuItem, RestaurantConfig } from '../../../types/menu';
 import fallbackDishImage from '../../../assets/zag.png';
 import { MenuCard } from '../../../components/menu/MenuCard';
+import { formatPortion, formatPrice, getAllergenName, getItemName } from '../../../utils/menuFormat';
 import { HOME_PAGE_TEXT } from '../constants/homePageText';
 
 interface ItemDetailsModalProps {
   selectedItem: MenuItem | null;
+  restaurant: RestaurantConfig;
   currentLanguage: Language;
   relatedItems: MenuItem[];
   modalBodyRef: MutableRefObject<HTMLDivElement | null>;
@@ -23,6 +25,7 @@ interface ItemDetailsModalProps {
 
 export function ItemDetailsModal({
   selectedItem,
+  restaurant,
   currentLanguage,
   relatedItems,
   modalBodyRef,
@@ -38,6 +41,33 @@ export function ItemDetailsModal({
   onTouchEnd,
 }: ItemDetailsModalProps) {
   if (!selectedItem) return null;
+
+  const { currency } = restaurant.settings;
+  const itemName = getItemName(selectedItem, currentLanguage);
+  const allergens = restaurant.allergens.filter((allergen) =>
+    selectedItem.allergens?.includes(allergen.id)
+  );
+  const facts: Array<{ label: string; value: string }> = [];
+  if (selectedItem.portion) {
+    facts.push({ label: HOME_PAGE_TEXT.portion[currentLanguage], value: formatPortion(selectedItem.portion, currentLanguage) });
+  }
+  if (selectedItem.calories) {
+    facts.push({
+      label: HOME_PAGE_TEXT.calories[currentLanguage],
+      value: `${selectedItem.calories} ${currentLanguage === 'ru' ? 'ккал' : 'kcal'}`,
+    });
+  }
+  if (selectedItem.spicy) {
+    facts.push({
+      label: HOME_PAGE_TEXT.spicy[currentLanguage],
+      value: '🌶️'.repeat(selectedItem.spicy),
+    });
+  }
+  if (selectedItem.vegan) {
+    facts.push({ label: '🌿', value: HOME_PAGE_TEXT.filterVegan[currentLanguage] });
+  } else if (selectedItem.vegetarian) {
+    facts.push({ label: '🌱', value: HOME_PAGE_TEXT.filterVegetarian[currentLanguage] });
+  }
 
   const imageSrc = selectedItem.image?.trim() ? selectedItem.image : fallbackDishImage;
   const maxBackdropOpacity = 0.35;
@@ -100,7 +130,7 @@ export function ItemDetailsModal({
               ? 'transform 220ms cubic-bezier(0.4, 0, 1, 1), opacity 200ms ease-out'
             : 'transform 260ms cubic-bezier(0.2, 0.9, 0.3, 1), opacity 220ms ease-out',
         }}
-        className="relative h-[96vh] w-screen overflow-y-auto overscroll-contain rounded-t-3xl border border-emerald-200/80 bg-linear-to-b from-white via-emerald-50/65 to-amber-50/40 p-3 shadow-[0_22px_60px_rgba(2,44,34,0.30)] sm:h-[92vh] sm:max-w-3xl sm:rounded-3xl sm:p-6"
+        className="relative h-[96vh] w-screen overflow-y-auto overscroll-contain rounded-t-3xl border border-emerald-200/80 bg-linear-to-b from-white via-emerald-50 to-amber-50 p-3 shadow-[0_22px_60px_rgba(2,44,34,0.30)] sm:h-[92vh] sm:max-w-3xl sm:rounded-3xl sm:p-6"
       >
         <div className="mb-3 flex justify-center">
           <span className="h-1.5 w-14 rounded-full bg-emerald-500/45 animate-handle-breathe" />
@@ -109,7 +139,12 @@ export function ItemDetailsModal({
           <p className="mb-1 text-[11px] font-semibold uppercase tracking-[0.16em] text-emerald-700/85">
             {HOME_PAGE_TEXT.detailsTitle[currentLanguage]}
           </p>
-          <h2 className="text-2xl font-semibold tracking-tight text-emerald-950">{selectedItem.name}</h2>
+          <h2 className="text-2xl font-semibold tracking-tight text-emerald-950">{itemName}</h2>
+          <p className="mt-1 text-xl font-bold text-emerald-800 tabular-nums">
+            {selectedItem.isComplimentary
+              ? HOME_PAGE_TEXT.complimentary[currentLanguage]
+              : formatPrice(selectedItem.price, currency, currentLanguage)}
+          </p>
         </div>
 
         <div className="absolute right-3 top-3 sm:right-5 sm:top-5">
@@ -126,7 +161,7 @@ export function ItemDetailsModal({
         <div className="mx-auto mb-3 w-full max-w-md overflow-hidden rounded-2xl border border-emerald-200/80 bg-emerald-50/40 shadow-[0_10px_24px_rgba(2,44,34,0.14)]">
           <img
             src={imageSrc}
-            alt={selectedItem.name}
+            alt={itemName}
             loading="eager"
             decoding="async"
             fetchPriority="high"
@@ -140,6 +175,30 @@ export function ItemDetailsModal({
         <p className="mb-3 rounded-2xl border border-emerald-100/90 bg-white/75 p-3 text-slate-700 shadow-sm backdrop-blur-sm sm:p-4">
           {selectedItem.description[currentLanguage] || selectedItem.description.en}
         </p>
+
+        {facts.length > 0 && (
+          <ul className="mb-3 flex flex-wrap gap-2">
+            {facts.map((fact) => (
+              <li
+                key={fact.label}
+                className="rounded-full border border-emerald-100 bg-white/80 px-3 py-1.5 text-sm text-emerald-950"
+              >
+                <span className="text-slate-500">{fact.label}</span> {fact.value}
+              </li>
+            ))}
+          </ul>
+        )}
+
+        {allergens.length > 0 && (
+          <p className="mb-3 rounded-2xl border border-amber-200/80 bg-amber-50/80 p-3 text-sm text-slate-700">
+            <span className="font-semibold text-amber-900">
+              {HOME_PAGE_TEXT.allergens[currentLanguage]}:
+            </span>{' '}
+            {allergens
+              .map((allergen) => `${allergen.icon ?? ''} ${getAllergenName(allergen, currentLanguage)}`.trim())
+              .join(', ')}
+          </p>
+        )}
 
         {relatedItems.length > 0 && (
           <section className="mb-4 rounded-2xl border border-emerald-200/80 bg-linear-to-br from-white to-emerald-50/80 p-3 shadow-sm sm:p-4">
@@ -159,6 +218,7 @@ export function ItemDetailsModal({
                     <MenuCard
                       item={relatedItem}
                       language={currentLanguage}
+                      currency={currency}
                       onClick={onRelatedItemClick}
                     />
                   </div>

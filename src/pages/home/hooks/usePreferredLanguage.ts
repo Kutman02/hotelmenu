@@ -1,11 +1,11 @@
 import { useEffect, useState } from 'react';
+import { DEFAULT_LANGUAGE, LANGUAGES } from '../../../constants/languages';
 import type { Language } from '../../../types/menu';
 
 const STORAGE_KEY = 'preferredLanguage';
-const SUPPORTED_LANGUAGES: readonly Language[] = ['en', 'ru', 'tr'];
 
 const isLanguage = (value: string | null): value is Language =>
-  value !== null && SUPPORTED_LANGUAGES.includes(value as Language);
+  value !== null && LANGUAGES.includes(value as Language);
 
 const readSavedLanguage = (): Language | null => {
   if (typeof window === 'undefined') return null;
@@ -13,7 +13,7 @@ const readSavedLanguage = (): Language | null => {
   return isLanguage(saved) ? saved : null;
 };
 
-export function usePreferredLanguage(defaultLanguage: Language = 'en') {
+export function usePreferredLanguage(defaultLanguage: Language = DEFAULT_LANGUAGE) {
   const [currentLanguage, setCurrentLanguage] = useState<Language>(
     () => readSavedLanguage() ?? defaultLanguage
   );
@@ -22,8 +22,9 @@ export function usePreferredLanguage(defaultLanguage: Language = 'en') {
   );
 
   useEffect(() => {
-    window.localStorage.setItem(STORAGE_KEY, currentLanguage);
-  }, [currentLanguage]);
+    document.documentElement.lang = currentLanguage;
+    if (hasSelectedLanguage) window.localStorage.setItem(STORAGE_KEY, currentLanguage);
+  }, [currentLanguage, hasSelectedLanguage]);
 
   const selectLanguage = (language: Language) => {
     setCurrentLanguage(language);

@@ -12,6 +12,7 @@ interface ItemEditorModalProps {
   supportedLanguages: Language[];
   onClose: () => void;
   onPatchDraft: (patch: Partial<MenuItem>) => void;
+  onSetItemName: (lang: Language, value: string) => void;
   onSetItemDescription: (lang: Language, value: string) => void;
   onToggleItemAllergen: (allergenId: string) => void;
   onSetIncludedItemIdsFromText: (value: string) => void;
@@ -31,6 +32,7 @@ export function ItemEditorModal({
   supportedLanguages,
   onClose,
   onPatchDraft,
+  onSetItemName,
   onSetItemDescription,
   onToggleItemAllergen,
   onSetIncludedItemIdsFromText,
@@ -113,6 +115,7 @@ export function ItemEditorModal({
             canEdit={canEdit}
             supportedLanguages={supportedLanguages}
             onPatchDraft={onPatchDraft}
+            onSetItemName={onSetItemName}
             onSetItemDescription={onSetItemDescription}
             onToggleItemAllergen={onToggleItemAllergen}
             onSetIncludedItemIdsFromText={onSetIncludedItemIdsFromText}

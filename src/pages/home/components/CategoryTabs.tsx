@@ -12,10 +12,6 @@ interface CategoryTabsProps {
 }
 
 const getCategoryTabLabel = (category: MenuCategory, currentLanguage: Language) => {
-  if (category.id === 'organic_eggs') {
-    return 'Organic Eggs';
-  }
-
   return category.displayName[currentLanguage] || category.displayName.en;
 };
 

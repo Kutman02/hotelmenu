@@ -5,6 +5,7 @@ import type { MenuCategory as MenuCategoryType, MenuItem, Language } from '../..
 export interface MenuCategoryProps {
   category: MenuCategoryType;
   language: Language;
+  currency: string;
   onItemClick?: (item: MenuItem) => void;
 }
 
@@ -28,16 +29,20 @@ const getCountLabel = (count: number, language: Language, group?: MenuCategoryTy
     const word = isBeverageCategory
       ? getRussianPluralForm(count, ['напиток', 'напитка', 'напитков'])
       : getRussianPluralForm(count, ['позиция', 'позиции', 'позиций']);
-    return `${count} ${word} доступно`;
+    return `${count} ${word}`;
   }
 
   if (language === 'en') {
-    if (isBeverageCategory) return `${count} ${count === 1 ? 'drink' : 'drinks'} available`;
-    return `${count} ${count === 1 ? 'item' : 'items'} available`;
+    if (isBeverageCategory) return `${count} ${count === 1 ? 'drink' : 'drinks'}`;
+    return `${count} ${count === 1 ? 'item' : 'items'}`;
   }
 
-  if (isBeverageCategory) return `${count} icecek mevcut`;
-  return `${count} urun mevcut`;
+  if (language === 'de') {
+    if (isBeverageCategory) return `${count} ${count === 1 ? 'Getränk' : 'Getränke'}`;
+    return `${count} ${count === 1 ? 'Gericht' : 'Gerichte'}`;
+  }
+
+  return isBeverageCategory ? `${count} içecek` : `${count} ürün`;
 };
 
 const getEmptyLabel = (language: Language, group?: MenuCategoryType['group']) => {
@@ -55,14 +60,21 @@ const getEmptyLabel = (language: Language, group?: MenuCategoryType['group']) =>
       : 'No items available in this category';
   }
 
+  if (language === 'de') {
+    return isBeverageCategory
+      ? 'Derzeit keine Getränke in dieser Kategorie'
+      : 'Derzeit keine Gerichte in dieser Kategorie';
+  }
+
   return isBeverageCategory
-    ? 'Bu kategoride su an icecek yok'
-    : 'Bu kategoride su an urun yok';
+    ? 'Bu kategoride şu an içecek yok'
+    : 'Bu kategoride şu an ürün yok';
 };
 
 export const MenuCategory = memo(function MenuCategory({
   category,
   language,
+  currency,
   onItemClick,
 }: MenuCategoryProps) {
   const availableItems = useMemo(() => category.items.filter((item) => item.available), [category.items]);
@@ -70,33 +82,32 @@ export const MenuCategory = memo(function MenuCategory({
   return (
     <section
       id={`cat-${category.id}`}
-      className="mb-8 scroll-mt-24 sm:scroll-mt-28 sm:mb-10"
-      style={{ contentVisibility: 'auto' }}
+      className="mb-6 scroll-mt-24 sm:scroll-mt-28 sm:mb-8"
+      style={{ contentVisibility: 'auto', containIntrinsicSize: 'auto 420px' }}
     >
       {/* Category Header */}
-      <div className="mb-3 rounded-2xl border border-emerald-100/80 bg-linear-to-r from-white via-emerald-50/70 to-amber-50/45 p-3 shadow-[0_4px_12px_rgba(6,78,59,0.08)]">
-        <div className="mb-1.5 flex items-center gap-2.5">
-          {category.icon && (
-            <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-emerald-100/90 text-2xl ring-1 ring-emerald-200/80">
-              {category.icon}
-            </span>
-          )}
-          <h2 className="line-clamp-2 text-xl font-semibold tracking-tight text-emerald-950 sm:text-2xl">
-            {category.displayName[language] || category.displayName.en}
-          </h2>
-        </div>
-        <p className="text-xs font-medium uppercase tracking-wide text-emerald-700/85 sm:text-sm">
+      <div className="mb-2.5 flex items-center gap-2.5 px-0.5">
+        {category.icon && (
+          <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-emerald-100/90 text-lg ring-1 ring-emerald-200/80">
+            {category.icon}
+          </span>
+        )}
+        <h2 className="min-w-0 truncate text-lg font-semibold tracking-tight text-emerald-950 sm:text-xl">
+          {category.displayName[language] || category.displayName.en}
+        </h2>
+        <p className="ml-auto shrink-0 text-xs font-medium text-emerald-700/85">
           {getCountLabel(availableItems.length, language, category.group)}
         </p>
       </div>
 
       {/* Compact list for faster scanning */}
-      <div className="space-y-2">
+      <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-3">
         {availableItems.map((item) => (
           <MenuCard
             key={item.id}
             item={item}
             language={language}
+            currency={currency}
             onClick={onItemClick}
           />
         ))}

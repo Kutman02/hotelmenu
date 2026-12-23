@@ -38,6 +38,8 @@ export function useItemEditorActions({
             ...prev,
             draft: {
               ...prev.draft,
+              // A new image makes the old thumbnail stale.
+              ...('image' in patch ? { thumbnail: undefined } : {}),
               ...patch,
             },
           }
@@ -54,6 +56,23 @@ export function useItemEditorActions({
               ...prev.draft,
               description: {
                 ...prev.draft.description,
+                [lang]: value,
+              },
+            },
+          }
+        : prev
+    );
+  };
+
+  const setItemName = (lang: Language, value: string) => {
+    setItemEditor((prev) =>
+      prev
+        ? {
+            ...prev,
+            draft: {
+              ...prev.draft,
+              displayName: {
+                ...prev.draft.displayName,
                 [lang]: value,
               },
             },
@@ -228,6 +247,7 @@ export function useItemEditorActions({
 
   return {
     patchItemDraft,
+    setItemName,
     setItemDescription,
     toggleItemAllergen,
     setIncludedItemIdsFromText,

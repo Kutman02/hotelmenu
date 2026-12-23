@@ -1,5 +1,6 @@
 import { useMemo } from 'react';
 import type { Language, MenuCategory, RestaurantConfig } from '../../../types/menu';
+import { getItemName } from '../../../utils/menuFormat';
 import type { DietFilter } from '../types';
 
 interface UseFilteredCategoriesParams {
@@ -29,7 +30,7 @@ export function useFilteredCategories({
         const items = category.items.filter((item) => {
           if (!item.available) return false;
 
-          const nameMatch = item.name.toLowerCase().includes(query);
+          const nameMatch = getItemName(item, currentLanguage).toLowerCase().includes(query);
           const localizedDescription = item.description[currentLanguage] || item.description.en || '';
           const descriptionMatch = localizedDescription.toLowerCase().includes(query);
 

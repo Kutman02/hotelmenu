@@ -1,7 +1,7 @@
 import supportedLanguages from './supportedLanguages.json';
-import breakfastInfo from './restaurants/breakfast/info.json';
-import breakfastAllergens from './restaurants/breakfast/allergens.json';
-import breakfastCategories from './restaurants/breakfast/categories.json';
+import restaurantInfo from './restaurants/main/info.json';
+import restaurantAllergens from './restaurants/main/allergens.json';
+import restaurantCategories from './restaurants/main/categories.json';
 import type {
   Allergen,
   Language,
@@ -17,9 +17,9 @@ const assembledMenuData: MenuData = {
   supportedLanguages: supportedLanguages as Language[],
   restaurants: [
     {
-      ...(breakfastInfo as RestaurantInfoWithoutCollections),
-      allergens: breakfastAllergens as Allergen[],
-      categories: breakfastCategories as MenuCategory[],
+      ...(restaurantInfo as RestaurantInfoWithoutCollections),
+      allergens: restaurantAllergens as Allergen[],
+      categories: restaurantCategories as MenuCategory[],
     },
   ],
 };

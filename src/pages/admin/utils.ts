@@ -3,7 +3,7 @@ import type { FieldTranslations, MenuCategory, MenuData, MenuItem } from '../../
 
 export const FALLBACK_DISH_IMAGE = fallbackDishImage;
 
-export const emptyTranslations = (): FieldTranslations => ({ en: '', ru: '', tr: '' });
+export const emptyTranslations = (): FieldTranslations => ({ en: '', ru: '', tr: '', de: '' });
 
 export const createMenuItem = (): MenuItem => ({
   id: `item_${Date.now()}`,
@@ -25,7 +25,7 @@ export const createMenuItem = (): MenuItem => ({
 export const createCategory = (): MenuCategory => ({
   id: `category_${Date.now()}`,
   name: 'New Category',
-  displayName: { en: 'New Category', ru: 'Новая категория', tr: 'Yeni kategori' },
+  displayName: { en: 'New Category', ru: 'Новая категория', tr: 'Yeni kategori', de: 'Neue Kategorie' },
   icon: '🍽️',
   group: 'your_selections',
   hidden: false,
@@ -53,10 +53,11 @@ export const normalizeTranslations = (value: FieldTranslations): FieldTranslatio
   en: normalizeText(value.en),
   ru: normalizeText(value.ru),
   tr: normalizeText(value.tr),
+  de: normalizeText(value.de),
 });
 
 export const getBestTranslation = (value: FieldTranslations) =>
-  normalizeText(value.en) || normalizeText(value.ru) || normalizeText(value.tr);
+  normalizeText(value.en) || normalizeText(value.ru) || normalizeText(value.tr) || normalizeText(value.de);
 
 export const getCategoryLabel = (category: MenuCategory) =>
   getBestTranslation(category.displayName) || normalizeText(category.name) || normalizeText(category.id);
@@ -187,6 +188,7 @@ export const prepareMenuItem = (item: MenuItem): MenuItem => ({
   ...item,
   id: normalizeText(item.id) || `item_${Date.now()}`,
   name: normalizeText(item.name) || 'New Item',
+  displayName: normalizeTranslations(item.displayName ?? {}),
   image: normalizeText(item.image),
   description: normalizeTranslations(item.description),
   price: Math.max(0, toSafeNumber(item.price)),
@@ -218,6 +220,7 @@ export const prepareCategory = (category: MenuCategory): MenuCategory => {
       en: normalizeText(category.displayName.en) || name,
       ru: normalizeText(category.displayName.ru) || name,
       tr: normalizeText(category.displayName.tr) || name,
+      de: normalizeText(category.displayName.de) || name,
     },
     items: category.items ?? [],
   };

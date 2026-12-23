@@ -1,7 +1,7 @@
-import type { Language } from '../../types/menu';
+import { LANGUAGES } from '../../constants/languages';
 import type { AdminSectionMeta } from './types';
 
-export const ALL_LANGUAGES: Language[] = ['en', 'ru', 'tr'];
+export const ALL_LANGUAGES = LANGUAGES;
 export const ALL_CATEGORIES_VALUE = '__all_categories__';
 
 export const ADMIN_SECTIONS: AdminSectionMeta[] = [

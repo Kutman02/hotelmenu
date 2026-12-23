@@ -177,21 +177,23 @@ html.reduce-motion .animate-soft-rise-in {
 }
 
 /* Mobile First - Base Typography */
-@media (max-width: 640px) {
-  body {
-    font-size: 14px;
-  }
+@layer base {
+  @media (max-width: 640px) {
+    body {
+      font-size: 14px;
+    }
 
-  h1 {
-    font-size: 24px;
-  }
+    h1 {
+      font-size: 24px;
+    }
 
-  h2 {
-    font-size: 20px;
-  }
+    h2 {
+      font-size: 20px;
+    }
 
-  h3 {
-    font-size: 18px;
+    h3 {
+      font-size: 18px;
+    }
   }
 }
 

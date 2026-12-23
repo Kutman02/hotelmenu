@@ -1,0 +1,1363 @@
+[
+  {
+    "id": "breakfast",
+    "name": "Breakfast",
+    "displayName": {
+      "en": "Breakfast",
+      "ru": "Завтраки",
+      "tr": "Kahvaltı",
+      "de": "Frühstück"
+    },
+    "icon": "🍳",
+    "group": "your_selections",
+    "items": [
+      {
+        "id": "turkish_breakfast",
+        "name": "Turkish Breakfast for Two",
+        "displayName": {
+          "en": "Turkish Breakfast for Two",
+          "ru": "Турецкий завтрак на двоих",
+          "tr": "İki Kişilik Serpme Kahvaltı",
+          "de": "Türkisches Frühstück für zwei"
+        },
+        "description": {
+          "en": "Cheeses, olives, honey, homemade jams, vegetables and fresh bread.",
+          "ru": "Сыры, оливки, мёд, домашние джемы, овощи и свежий хлеб.",
+          "tr": "Peynirler, zeytin, bal, ev yapımı reçeller, sebzeler ve taze ekmek.",
+          "de": "Käse, Oliven, Honig, hausgemachte Marmeladen, Gemüse und frisches Brot."
+        },
+        "price": 24,
+        "image": "/images/menu/turkish_breakfast.webp",
+        "thumbnail": "/images/menu/thumbs/turkish_breakfast.webp",
+        "available": true,
+        "vegetarian": true,
+        "vegan": false,
+        "spicy": 0,
+        "portion": "2 pers.",
+        "allergens": [
+          "gluten",
+          "dairy",
+          "eggs",
+          "sesame"
+        ],
+        "calories": 1150
+      },
+      {
+        "id": "eggs_kavurma",
+        "name": "Eggs with Kavurma",
+        "displayName": {
+          "en": "Eggs with Kavurma",
+          "ru": "Яичница с кавурмой",
+          "tr": "Kavurmalı Yumurta",
+          "de": "Spiegeleier mit Kavurma"
+        },
+        "description": {
+          "en": "Fried eggs with tender braised beef, served in a copper pan.",
+          "ru": "Глазунья с нежной тушёной говядиной в медной сковороде.",
+          "tr": "Bakır sahanda dana kavurmalı yumurta.",
+          "de": "Spiegeleier mit zart geschmortem Rindfleisch in der Kupferpfanne."
+        },
+        "price": 11,
+        "image": "/images/menu/eggs_kavurma.webp",
+        "thumbnail": "/images/menu/thumbs/eggs_kavurma.webp",
+        "available": true,
+        "vegetarian": false,
+        "vegan": false,
+        "spicy": 0,
+        "portion": "280 g",
+        "allergens": [
+          "eggs",
+          "dairy"
+        ],
+        "calories": 520
+      },
+      {
+        "id": "omelette",
+        "name": "Herb Omelette",
+        "displayName": {
+          "en": "Herb Omelette",
+          "ru": "Омлет с зеленью",
+          "tr": "Otlu Omlet",
+          "de": "Kräuteromelett"
+        },
+        "description": {
+          "en": "Three-egg omelette with fresh herbs and a small vegetable salad.",
+          "ru": "Омлет из трёх яиц со свежей зеленью и овощным салатом.",
+          "tr": "Taze otlu üç yumurtalı omlet, yanında sebze salatası.",
+          "de": "Omelett aus drei Eiern mit frischen Kräutern und kleinem Gemüsesalat."
+        },
+        "price": 9,
+        "image": "/images/menu/omelette.webp",
+        "thumbnail": "/images/menu/thumbs/omelette.webp",
+        "available": true,
+        "vegetarian": true,
+        "vegan": false,
+        "spicy": 0,
+        "portion": "250 g",
+        "allergens": [
+          "eggs",
+          "dairy"
+        ],
+        "calories": 390
+      },
+      {
+        "id": "avocado_toast",
+        "name": "Avocado Toast with Poached Egg",
+        "displayName": {
+          "en": "Avocado Toast with Poached Egg",
+          "ru": "Тост с авокадо и яйцом пашот",
+          "tr": "Poşe Yumurtalı Avokado Tost",
+          "de": "Avocado-Toast mit pochiertem Ei"
+        },
+        "description": {
+          "en": "Sourdough toast, crushed avocado, feta, microgreens and a poached egg.",
+          "ru": "Хлеб на закваске, авокадо, фета, микрозелень и яйцо пашот.",
+          "tr": "Ekşi mayalı ekmek, avokado, beyaz peynir, mikro filizler ve poşe yumurta.",
+          "de": "Sauerteigbrot, Avocado, Feta, Microgreens und pochiertes Ei."
+        },
+        "price": 12,
+        "image": "/images/menu/avocado_toast.webp",
+        "thumbnail": "/images/menu/thumbs/avocado_toast.webp",
+        "available": true,
+        "vegetarian": true,
+        "vegan": false,
+        "spicy": 0,
+        "portion": "260 g",
+        "allergens": [
+          "gluten",
+          "eggs",
+          "dairy"
+        ],
+        "calories": 430
+      },
+      {
+        "id": "pancakes",
+        "name": "Pancakes with Ice Cream",
+        "displayName": {
+          "en": "Pancakes with Ice Cream",
+          "ru": "Панкейки с мороженым",
+          "tr": "Dondurmalı Pankek",
+          "de": "Pancakes mit Eis"
+        },
+        "description": {
+          "en": "Fluffy pancakes with vanilla ice cream, fruit and chocolate sauce.",
+          "ru": "Пышные панкейки с ванильным мороженым, фруктами и шоколадным соусом.",
+          "tr": "Vanilyalı dondurma, meyve ve çikolata soslu yumuşak pankek.",
+          "de": "Fluffige Pancakes mit Vanilleeis, Früchten und Schokoladensauce."
+        },
+        "price": 10,
+        "image": "/images/menu/pancakes.webp",
+        "thumbnail": "/images/menu/thumbs/pancakes.webp",
+        "available": true,
+        "vegetarian": true,
+        "vegan": false,
+        "spicy": 0,
+        "portion": "240 g",
+        "allergens": [
+          "gluten",
+          "eggs",
+          "dairy"
+        ],
+        "calories": 560
+      },
+      {
+        "id": "croissant",
+        "name": "Butter Croissant",
+        "displayName": {
+          "en": "Butter Croissant",
+          "ru": "Сливочный круассан",
+          "tr": "Tereyağlı Kruvasan",
+          "de": "Buttercroissant"
+        },
+        "description": {
+          "en": "Baked every morning. Best with a cup of coffee.",
+          "ru": "Выпекаем каждое утро. Идеален с чашкой кофе.",
+          "tr": "Her sabah taze pişirilir. Kahveyle çok yakışır.",
+          "de": "Jeden Morgen frisch gebacken. Perfekt zu einer Tasse Kaffee."
+        },
+        "price": 5,
+        "image": "/images/menu/croissant.webp",
+        "thumbnail": "/images/menu/thumbs/croissant.webp",
+        "available": true,
+        "vegetarian": true,
+        "vegan": false,
+        "spicy": 0,
+        "portion": "80 g",
+        "allergens": [
+          "gluten",
+          "eggs",
+          "dairy"
+        ],
+        "calories": 340
+      }
+    ]
+  },
+  {
+    "id": "starters",
+    "name": "Starters & Salads",
+    "displayName": {
+      "en": "Starters & Salads",
+      "ru": "Закуски и салаты",
+      "tr": "Başlangıçlar ve Salatalar",
+      "de": "Vorspeisen & Salate"
+    },
+    "icon": "🥗",
+    "group": "your_selections",
+    "items": [
+      {
+        "id": "burrata",
+        "name": "Burrata with Arugula",
+        "displayName": {
+          "en": "Burrata with Arugula",
+          "ru": "Буррата с рукколой",
+          "tr": "Rokalı Burrata",
+          "de": "Burrata mit Rucola"
+        },
+        "description": {
+          "en": "Creamy burrata, arugula, cherry tomatoes and olive oil.",
+          "ru": "Нежная буррата, руккола, томаты черри и оливковое масло.",
+          "tr": "Kremsi burrata, roka, çeri domates ve zeytinyağı.",
+          "de": "Cremige Burrata, Rucola, Kirschtomaten und Olivenöl."
+        },
+        "price": 14,
+        "image": "/images/menu/burrata.webp",
+        "thumbnail": "/images/menu/thumbs/burrata.webp",
+        "available": true,
+        "vegetarian": true,
+        "vegan": false,
+        "spicy": 0,
+        "portion": "220 g",
+        "allergens": [
+          "dairy"
+        ],
+        "calories": 410
+      },
+      {
+        "id": "greek_salad",
+        "name": "Greek Salad",
+        "displayName": {
+          "en": "Greek Salad",
+          "ru": "Греческий салат",
+          "tr": "Yunan Salatası",
+          "de": "Griechischer Salat"
+        },
+        "description": {
+          "en": "Tomatoes, cucumber, peppers, onion, olives and feta.",
+          "ru": "Томаты, огурец, перец, лук, оливки и фета.",
+          "tr": "Domates, salatalık, biber, soğan, zeytin ve beyaz peynir.",
+          "de": "Tomaten, Gurke, Paprika, Zwiebeln, Oliven und Feta."
+        },
+        "price": 11,
+        "image": "/images/menu/greek_salad.webp",
+        "thumbnail": "/images/menu/thumbs/greek_salad.webp",
+        "available": true,
+        "vegetarian": true,
+        "vegan": false,
+        "spicy": 0,
+        "portion": "300 g",
+        "allergens": [
+          "dairy"
+        ],
+        "calories": 320
+      },
+      {
+        "id": "caesar_salad",
+        "name": "Caesar Salad",
+        "displayName": {
+          "en": "Caesar Salad",
+          "ru": "Салат «Цезарь»",
+          "tr": "Sezar Salata",
+          "de": "Caesar Salad"
+        },
+        "description": {
+          "en": "Romaine lettuce, croutons, parmesan and classic Caesar dressing.",
+          "ru": "Салат романо, гренки, пармезан и классический соус «Цезарь».",
+          "tr": "Marul, kruton, parmesan ve klasik Sezar sosu.",
+          "de": "Romanasalat, Croûtons, Parmesan und klassisches Caesar-Dressing."
+        },
+        "price": 12,
+        "image": "/images/menu/caesar_salad.webp",
+        "thumbnail": "/images/menu/thumbs/caesar_salad.webp",
+        "available": true,
+        "vegetarian": false,
+        "vegan": false,
+        "spicy": 0,
+        "portion": "260 g",
+        "allergens": [
+          "gluten",
+          "eggs",
+          "dairy",
+          "fish"
+        ],
+        "calories": 380
+      },
+      {
+        "id": "hummus",
+        "name": "Hummus",
+        "displayName": {
+          "en": "Hummus",
+          "ru": "Хумус",
+          "tr": "Humus",
+          "de": "Hummus"
+        },
+        "description": {
+          "en": "Chickpea and tahini cream with olive oil and paprika.",
+          "ru": "Паста из нута и тахини с оливковым маслом и паприкой.",
+          "tr": "Zeytinyağı ve kırmızı biberli nohut ve tahin ezmesi.",
+          "de": "Kichererbsen-Tahini-Creme mit Olivenöl und Paprika."
+        },
+        "price": 8,
+        "image": "/images/menu/hummus.webp",
+        "thumbnail": "/images/menu/thumbs/hummus.webp",
+        "available": true,
+        "vegetarian": true,
+        "vegan": true,
+        "spicy": 0,
+        "portion": "200 g",
+        "allergens": [
+          "sesame"
+        ],
+        "calories": 350
+      },
+      {
+        "id": "bruschetta",
+        "name": "Tomato Bruschetta",
+        "displayName": {
+          "en": "Tomato Bruschetta",
+          "ru": "Брускетта с томатами",
+          "tr": "Domatesli Bruschetta",
+          "de": "Tomaten-Bruschetta"
+        },
+        "description": {
+          "en": "Toasted baguette with tomatoes, basil, parmesan and olives.",
+          "ru": "Хрустящий багет с томатами, базиликом, пармезаном и оливками.",
+          "tr": "Domates, fesleğen, parmesan ve zeytinli kızarmış baget.",
+          "de": "Geröstetes Baguette mit Tomaten, Basilikum, Parmesan und Oliven."
+        },
+        "price": 9,
+        "image": "/images/menu/bruschetta.webp",
+        "thumbnail": "/images/menu/thumbs/bruschetta.webp",
+        "available": true,
+        "vegetarian": true,
+        "vegan": false,
+        "spicy": 0,
+        "portion": "5 pcs",
+        "allergens": [
+          "gluten",
+          "dairy"
+        ],
+        "calories": 360
+      }
+    ]
+  },
+  {
+    "id": "soups",
+    "name": "Soups",
+    "displayName": {
+      "en": "Soups",
+      "ru": "Супы",
+      "tr": "Çorbalar",
+      "de": "Suppen"
+    },
+    "icon": "🍲",
+    "group": "your_selections",
+    "items": [
+      {
+        "id": "lentil_soup",
+        "name": "Lentil Soup",
+        "displayName": {
+          "en": "Lentil Soup",
+          "ru": "Чечевичный суп",
+          "tr": "Mercimek Çorbası",
+          "de": "Linsensuppe"
+        },
+        "description": {
+          "en": "Silky lentil soup with cumin, lemon and coriander.",
+          "ru": "Нежный чечевичный суп с зирой, лимоном и кинзой.",
+          "tr": "Kimyon, limon ve kişnişli mercimek çorbası.",
+          "de": "Samtige Linsensuppe mit Kreuzkümmel, Zitrone und Koriander."
+        },
+        "price": 7,
+        "image": "/images/menu/lentil_soup.webp",
+        "thumbnail": "/images/menu/thumbs/lentil_soup.webp",
+        "available": true,
+        "vegetarian": true,
+        "vegan": true,
+        "spicy": 0,
+        "portion": "300 ml",
+        "allergens": [],
+        "calories": 240
+      },
+      {
+        "id": "tomato_soup",
+        "name": "Tomato Cream Soup",
+        "displayName": {
+          "en": "Tomato Cream Soup",
+          "ru": "Томатный крем-суп",
+          "tr": "Kremalı Domates Çorbası",
+          "de": "Tomatencremesuppe"
+        },
+        "description": {
+          "en": "Roasted tomatoes, cream and fresh basil.",
+          "ru": "Запечённые томаты, сливки и свежий базилик.",
+          "tr": "Közlenmiş domates, krema ve taze fesleğen.",
+          "de": "Geröstete Tomaten, Sahne und frisches Basilikum."
+        },
+        "price": 7,
+        "image": "/images/menu/tomato_soup.webp",
+        "thumbnail": "/images/menu/thumbs/tomato_soup.webp",
+        "available": true,
+        "vegetarian": true,
+        "vegan": false,
+        "spicy": 0,
+        "portion": "300 ml",
+        "allergens": [
+          "dairy"
+        ],
+        "calories": 210
+      },
+      {
+        "id": "mushroom_soup",
+        "name": "Cream of Mushroom Soup",
+        "displayName": {
+          "en": "Cream of Mushroom Soup",
+          "ru": "Грибной крем-суп",
+          "tr": "Kremalı Mantar Çorbası",
+          "de": "Pilzcremesuppe"
+        },
+        "description": {
+          "en": "Mushrooms and cream, served with crunchy croutons on request.",
+          "ru": "Грибы и сливки, по желанию подаём с гренками.",
+          "tr": "Mantar ve krema, isteğe göre krutonla servis edilir.",
+          "de": "Pilze und Sahne, auf Wunsch mit knusprigen Croûtons."
+        },
+        "price": 8,
+        "image": "/images/menu/mushroom_soup.webp",
+        "thumbnail": "/images/menu/thumbs/mushroom_soup.webp",
+        "available": true,
+        "vegetarian": true,
+        "vegan": false,
+        "spicy": 0,
+        "portion": "300 ml",
+        "allergens": [
+          "dairy"
+        ],
+        "calories": 260
+      }
+    ]
+  },
+  {
+    "id": "mains",
+    "name": "Main Courses",
+    "displayName": {
+      "en": "Main Courses",
+      "ru": "Основные блюда",
+      "tr": "Ana Yemekler",
+      "de": "Hauptgerichte"
+    },
+    "icon": "🥩",
+    "group": "your_selections",
+    "items": [
+      {
+        "id": "salmon",
+        "name": "Grilled Salmon",
+        "displayName": {
+          "en": "Grilled Salmon",
+          "ru": "Лосось на гриле",
+          "tr": "Izgara Somon",
+          "de": "Gegrillter Lachs"
+        },
+        "description": {
+          "en": "Salmon fillet with herbs, mashed potatoes and seasonal vegetables.",
+          "ru": "Филе лосося с травами, картофельное пюре и сезонные овощи.",
+          "tr": "Otlu somon fileto, patates püresi ve mevsim sebzeleri.",
+          "de": "Lachsfilet mit Kräutern, Kartoffelpüree und Saisongemüse."
+        },
+        "price": 24,
+        "image": "/images/menu/salmon.webp",
+        "thumbnail": "/images/menu/thumbs/salmon.webp",
+        "available": true,
+        "vegetarian": false,
+        "vegan": false,
+        "spicy": 0,
+        "portion": "350 g",
+        "allergens": [
+          "fish",
+          "dairy"
+        ],
+        "calories": 560
+      },
+      {
+        "id": "steak",
+        "name": "Beef Steak with Fries",
+        "displayName": {
+          "en": "Beef Steak with Fries",
+          "ru": "Стейк из говядины с картофелем фри",
+          "tr": "Patates Kızartmalı Dana Biftek",
+          "de": "Rindersteak mit Pommes"
+        },
+        "description": {
+          "en": "Beef steak with herb butter, fries and sauce.",
+          "ru": "Стейк из говядины с травяным маслом, картофелем фри и соусом.",
+          "tr": "Otlu tereyağı, patates kızartması ve sos eşliğinde dana biftek.",
+          "de": "Rindersteak mit Kräuterbutter, Pommes und Sauce."
+        },
+        "price": 28,
+        "image": "/images/menu/steak.webp",
+        "thumbnail": "/images/menu/thumbs/steak.webp",
+        "available": true,
+        "vegetarian": false,
+        "vegan": false,
+        "spicy": 0,
+        "portion": "400 g",
+        "allergens": [
+          "dairy"
+        ],
+        "calories": 820
+      },
+      {
+        "id": "lamb_chops",
+        "name": "Lamb Chops",
+        "displayName": {
+          "en": "Lamb Chops",
+          "ru": "Каре ягнёнка",
+          "tr": "Kuzu Pirzola",
+          "de": "Lammkoteletts"
+        },
+        "description": {
+          "en": "Pink-roasted lamb with creamy potatoes and rosemary.",
+          "ru": "Ягнёнок средней прожарки с картофельным гратеном и розмарином.",
+          "tr": "Kremalı patates ve biberiye eşliğinde kuzu pirzola.",
+          "de": "Rosa gebratenes Lamm mit cremigen Kartoffeln und Rosmarin."
+        },
+        "price": 29,
+        "image": "/images/menu/lamb_chops.webp",
+        "thumbnail": "/images/menu/thumbs/lamb_chops.webp",
+        "available": true,
+        "vegetarian": false,
+        "vegan": false,
+        "spicy": 0,
+        "portion": "350 g",
+        "allergens": [
+          "dairy"
+        ],
+        "calories": 690
+      },
+      {
+        "id": "chicken_skewers",
+        "name": "Chicken Skewers with Rice",
+        "displayName": {
+          "en": "Chicken Skewers with Rice",
+          "ru": "Куриные шашлычки с рисом",
+          "tr": "Pilavlı Tavuk Şiş",
+          "de": "Hähnchenspieße mit Reis"
+        },
+        "description": {
+          "en": "Marinated grilled chicken, spiced rice, salad and sauce.",
+          "ru": "Маринованная курица на гриле, пряный рис, салат и соус.",
+          "tr": "Marine edilmiş ızgara tavuk, baharatlı pilav, salata ve sos.",
+          "de": "Mariniertes Hähnchen vom Grill, Gewürzreis, Salat und Sauce."
+        },
+        "price": 18,
+        "image": "/images/menu/chicken_skewers.webp",
+        "thumbnail": "/images/menu/thumbs/chicken_skewers.webp",
+        "available": true,
+        "vegetarian": false,
+        "vegan": false,
+        "spicy": 1,
+        "portion": "380 g",
+        "allergens": [],
+        "calories": 640
+      },
+      {
+        "id": "burger",
+        "name": "Cheeseburger with Onion Rings",
+        "displayName": {
+          "en": "Cheeseburger with Onion Rings",
+          "ru": "Чизбургер с луковыми кольцами",
+          "tr": "Soğan Halkalı Cheeseburger",
+          "de": "Cheeseburger mit Zwiebelringen"
+        },
+        "description": {
+          "en": "Beef patty, melted cheddar, crispy onion rings and a soft bun.",
+          "ru": "Говяжья котлета, чеддер, хрустящие луковые кольца и мягкая булочка.",
+          "tr": "Dana köfte, erimiş cheddar, çıtır soğan halkaları ve yumuşak ekmek.",
+          "de": "Rindfleisch-Patty, geschmolzener Cheddar, knusprige Zwiebelringe und weiches Brötchen."
+        },
+        "price": 16,
+        "image": "/images/menu/burger.webp",
+        "thumbnail": "/images/menu/thumbs/burger.webp",
+        "available": true,
+        "vegetarian": false,
+        "vegan": false,
+        "spicy": 0,
+        "portion": "350 g",
+        "allergens": [
+          "gluten",
+          "dairy",
+          "eggs",
+          "sesame"
+        ],
+        "calories": 850
+      }
+    ]
+  },
+  {
+    "id": "pizza_pasta",
+    "name": "Pizza & Pasta",
+    "displayName": {
+      "en": "Pizza & Pasta",
+      "ru": "Пицца и паста",
+      "tr": "Pizza ve Makarna",
+      "de": "Pizza & Pasta"
+    },
+    "icon": "🍕",
+    "group": "your_selections",
+    "items": [
+      {
+        "id": "margherita",
+        "name": "Pizza Margherita",
+        "displayName": {
+          "en": "Pizza Margherita",
+          "ru": "Пицца «Маргарита»",
+          "tr": "Margherita Pizza",
+          "de": "Pizza Margherita"
+        },
+        "description": {
+          "en": "Tomato sauce, mozzarella and fresh basil.",
+          "ru": "Томатный соус, моцарелла и свежий базилик.",
+          "tr": "Domates sosu, mozzarella ve taze fesleğen.",
+          "de": "Tomatensauce, Mozzarella und frisches Basilikum."
+        },
+        "price": 14,
+        "image": "/images/menu/margherita.webp",
+        "thumbnail": "/images/menu/thumbs/margherita.webp",
+        "available": true,
+        "vegetarian": true,
+        "vegan": false,
+        "spicy": 0,
+        "portion": "30 cm",
+        "allergens": [
+          "gluten",
+          "dairy"
+        ],
+        "calories": 780
+      },
+      {
+        "id": "pepperoni",
+        "name": "Pizza Pepperoni",
+        "displayName": {
+          "en": "Pizza Pepperoni",
+          "ru": "Пицца «Пепперони»",
+          "tr": "Pepperoni Pizza",
+          "de": "Pizza Pepperoni"
+        },
+        "description": {
+          "en": "Tomato sauce, mozzarella and spicy pepperoni.",
+          "ru": "Томатный соус, моцарелла и острая пепперони.",
+          "tr": "Domates sosu, mozzarella ve baharatlı pepperoni.",
+          "de": "Tomatensauce, Mozzarella und würzige Peperoniwurst."
+        },
+        "price": 16,
+        "image": "/images/menu/pepperoni.webp",
+        "thumbnail": "/images/menu/thumbs/pepperoni.webp",
+        "available": true,
+        "vegetarian": false,
+        "vegan": false,
+        "spicy": 1,
+        "portion": "30 cm",
+        "allergens": [
+          "gluten",
+          "dairy"
+        ],
+        "calories": 920
+      },
+      {
+        "id": "carbonara",
+        "name": "Spaghetti Carbonara",
+        "displayName": {
+          "en": "Spaghetti Carbonara",
+          "ru": "Спагетти карбонара",
+          "tr": "Spagetti Carbonara",
+          "de": "Spaghetti Carbonara"
+        },
+        "description": {
+          "en": "Egg yolk, aged cheese, crispy bacon and black pepper.",
+          "ru": "Яичный желток, выдержанный сыр, хрустящий бекон и чёрный перец.",
+          "tr": "Yumurta sarısı, olgun peynir, çıtır bacon ve karabiber.",
+          "de": "Eigelb, gereifter Käse, knuspriger Speck und schwarzer Pfeffer."
+        },
+        "price": 15,
+        "image": "/images/menu/carbonara.webp",
+        "thumbnail": "/images/menu/thumbs/carbonara.webp",
+        "available": true,
+        "vegetarian": false,
+        "vegan": false,
+        "spicy": 0,
+        "portion": "320 g",
+        "allergens": [
+          "gluten",
+          "dairy",
+          "eggs"
+        ],
+        "calories": 720
+      },
+      {
+        "id": "risotto",
+        "name": "Pumpkin Risotto",
+        "displayName": {
+          "en": "Pumpkin Risotto",
+          "ru": "Ризотто с тыквой",
+          "tr": "Balkabaklı Risotto",
+          "de": "Kürbisrisotto"
+        },
+        "description": {
+          "en": "Creamy arborio rice with pumpkin and parmesan.",
+          "ru": "Сливочный рис арборио с тыквой и пармезаном.",
+          "tr": "Balkabağı ve parmesanlı kremsi arborio pirinci.",
+          "de": "Cremiger Arborio-Reis mit Kürbis und Parmesan."
+        },
+        "price": 15,
+        "image": "/images/menu/risotto.webp",
+        "thumbnail": "/images/menu/thumbs/risotto.webp",
+        "available": true,
+        "vegetarian": true,
+        "vegan": false,
+        "spicy": 0,
+        "portion": "320 g",
+        "allergens": [
+          "dairy"
+        ],
+        "calories": 590
+      }
+    ]
+  },
+  {
+    "id": "desserts",
+    "name": "Desserts",
+    "displayName": {
+      "en": "Desserts",
+      "ru": "Десерты",
+      "tr": "Tatlılar",
+      "de": "Desserts"
+    },
+    "icon": "🍰",
+    "group": "your_selections",
+    "items": [
+      {
+        "id": "baklava",
+        "name": "Pistachio Baklava",
+        "displayName": {
+          "en": "Pistachio Baklava",
+          "ru": "Пахлава с фисташками",
+          "tr": "Fıstıklı Baklava",
+          "de": "Pistazien-Baklava"
+        },
+        "description": {
+          "en": "Thin layers of pastry with nuts, syrup and pistachios.",
+          "ru": "Тонкие слои теста с орехами, сиропом и фисташками.",
+          "tr": "İnce yufka katları, kuruyemiş, şerbet ve Antep fıstığı.",
+          "de": "Dünne Teigschichten mit Nüssen, Sirup und Pistazien."
+        },
+        "price": 8,
+        "image": "/images/menu/baklava.webp",
+        "thumbnail": "/images/menu/thumbs/baklava.webp",
+        "available": true,
+        "vegetarian": true,
+        "vegan": false,
+        "spicy": 0,
+        "portion": "150 g",
+        "allergens": [
+          "gluten",
+          "dairy",
+          "nuts"
+        ],
+        "calories": 480
+      },
+      {
+        "id": "tiramisu",
+        "name": "Tiramisu",
+        "displayName": {
+          "en": "Tiramisu",
+          "ru": "Тирамису",
+          "tr": "Tiramisu",
+          "de": "Tiramisu"
+        },
+        "description": {
+          "en": "Mascarpone cream, coffee-soaked biscuits and cocoa.",
+          "ru": "Крем из маскарпоне, пропитанное кофе печенье и какао.",
+          "tr": "Mascarpone kreması, kahveli bisküvi ve kakao.",
+          "de": "Mascarponecreme, in Kaffee getränkte Biskuits und Kakao."
+        },
+        "price": 9,
+        "image": "/images/menu/tiramisu.webp",
+        "thumbnail": "/images/menu/thumbs/tiramisu.webp",
+        "available": true,
+        "vegetarian": true,
+        "vegan": false,
+        "spicy": 0,
+        "portion": "160 g",
+        "allergens": [
+          "gluten",
+          "dairy",
+          "eggs"
+        ],
+        "calories": 430
+      },
+      {
+        "id": "cheesecake",
+        "name": "Cheesecake with Berries",
+        "displayName": {
+          "en": "Cheesecake with Berries",
+          "ru": "Чизкейк с ягодами",
+          "tr": "Orman Meyveli Cheesecake",
+          "de": "Käsekuchen mit Beeren"
+        },
+        "description": {
+          "en": "Smooth cream cheese on a biscuit base with fresh berries.",
+          "ru": "Нежный сливочный сыр на основе из печенья со свежими ягодами.",
+          "tr": "Bisküvi tabanı üzerinde krem peynir ve taze meyveler.",
+          "de": "Zarter Frischkäse auf Keksboden mit frischen Beeren."
+        },
+        "price": 9,
+        "image": "/images/menu/cheesecake.webp",
+        "thumbnail": "/images/menu/thumbs/cheesecake.webp",
+        "available": true,
+        "vegetarian": true,
+        "vegan": false,
+        "spicy": 0,
+        "portion": "170 g",
+        "allergens": [
+          "gluten",
+          "dairy",
+          "eggs"
+        ],
+        "calories": 460
+      },
+      {
+        "id": "lava_cake",
+        "name": "Chocolate Fondant",
+        "displayName": {
+          "en": "Chocolate Fondant",
+          "ru": "Шоколадный фондан",
+          "tr": "Çikolatalı Fondan",
+          "de": "Schokoladenfondant"
+        },
+        "description": {
+          "en": "Warm chocolate cake with a soft centre and vanilla ice cream.",
+          "ru": "Тёплый шоколадный кекс с жидкой начинкой и ванильным мороженым.",
+          "tr": "Akışkan dolgulu sıcak çikolatalı kek ve vanilyalı dondurma.",
+          "de": "Warmer Schokoladenkuchen mit weichem Kern und Vanilleeis."
+        },
+        "price": 10,
+        "image": "/images/menu/lava_cake.webp",
+        "thumbnail": "/images/menu/thumbs/lava_cake.webp",
+        "available": true,
+        "vegetarian": true,
+        "vegan": false,
+        "spicy": 0,
+        "portion": "180 g",
+        "allergens": [
+          "gluten",
+          "dairy",
+          "eggs"
+        ],
+        "calories": 540
+      },
+      {
+        "id": "ice_cream",
+        "name": "Ice Cream",
+        "displayName": {
+          "en": "Ice Cream",
+          "ru": "Мороженое",
+          "tr": "Dondurma",
+          "de": "Eisbecher"
+        },
+        "description": {
+          "en": "Three scoops with chocolate, nuts and meringue.",
+          "ru": "Три шарика с шоколадом, орехами и безе.",
+          "tr": "Çikolata, kuruyemiş ve beze ile üç top dondurma.",
+          "de": "Drei Kugeln mit Schokolade, Nüssen und Baiser."
+        },
+        "price": 7,
+        "image": "/images/menu/ice_cream.webp",
+        "thumbnail": "/images/menu/thumbs/ice_cream.webp",
+        "available": true,
+        "vegetarian": true,
+        "vegan": false,
+        "spicy": 0,
+        "portion": "3 scoops",
+        "allergens": [
+          "dairy",
+          "eggs",
+          "nuts"
+        ],
+        "calories": 330
+      }
+    ]
+  },
+  {
+    "id": "hot_drinks",
+    "name": "Coffee & Tea",
+    "displayName": {
+      "en": "Coffee & Tea",
+      "ru": "Кофе и чай",
+      "tr": "Kahve ve Çay",
+      "de": "Kaffee & Tee"
+    },
+    "icon": "☕",
+    "group": "beverages",
+    "items": [
+      {
+        "id": "espresso",
+        "name": "Espresso",
+        "displayName": {
+          "en": "Espresso",
+          "ru": "Эспрессо",
+          "tr": "Espresso",
+          "de": "Espresso"
+        },
+        "description": {
+          "en": "Short, strong coffee with a golden crema.",
+          "ru": "Крепкий кофе с золотистой пенкой.",
+          "tr": "Altın rengi kremalı, kısa ve sert kahve.",
+          "de": "Kurzer, kräftiger Kaffee mit goldener Crema."
+        },
+        "price": 3,
+        "image": "/images/menu/espresso.webp",
+        "thumbnail": "/images/menu/thumbs/espresso.webp",
+        "available": true,
+        "vegetarian": true,
+        "vegan": true,
+        "spicy": 0,
+        "portion": "30 ml",
+        "allergens": [],
+        "calories": 5
+      },
+      {
+        "id": "cappuccino",
+        "name": "Cappuccino",
+        "displayName": {
+          "en": "Cappuccino",
+          "ru": "Капучино",
+          "tr": "Cappuccino",
+          "de": "Cappuccino"
+        },
+        "description": {
+          "en": "Espresso with steamed milk, thick foam and cocoa.",
+          "ru": "Эспрессо с молоком, плотной пенкой и какао.",
+          "tr": "Espresso, buharla ısıtılmış süt, yoğun köpük ve kakao.",
+          "de": "Espresso mit Milch, festem Schaum und Kakao."
+        },
+        "price": 4.5,
+        "image": "/images/menu/cappuccino.webp",
+        "thumbnail": "/images/menu/thumbs/cappuccino.webp",
+        "available": true,
+        "vegetarian": true,
+        "vegan": false,
+        "spicy": 0,
+        "portion": "200 ml",
+        "allergens": [
+          "dairy"
+        ],
+        "calories": 110
+      },
+      {
+        "id": "latte",
+        "name": "Caffè Latte",
+        "displayName": {
+          "en": "Caffè Latte",
+          "ru": "Латте",
+          "tr": "Latte",
+          "de": "Caffè Latte"
+        },
+        "description": {
+          "en": "Espresso with plenty of silky steamed milk.",
+          "ru": "Эспрессо с большим количеством шелковистого молока.",
+          "tr": "Espresso ve bol ipeksi süt.",
+          "de": "Espresso mit viel samtiger Milch."
+        },
+        "price": 5,
+        "image": "/images/menu/latte.webp",
+        "thumbnail": "/images/menu/thumbs/latte.webp",
+        "available": true,
+        "vegetarian": true,
+        "vegan": false,
+        "spicy": 0,
+        "portion": "300 ml",
+        "allergens": [
+          "dairy"
+        ],
+        "calories": 160
+      },
+      {
+        "id": "turkish_coffee",
+        "name": "Turkish Coffee on Sand",
+        "displayName": {
+          "en": "Turkish Coffee on Sand",
+          "ru": "Кофе по-турецки на песке",
+          "tr": "Kumda Türk Kahvesi",
+          "de": "Türkischer Kaffee auf Sand"
+        },
+        "description": {
+          "en": "Slowly brewed in a copper cezve on hot sand.",
+          "ru": "Медленно варится в медной джезве на горячем песке.",
+          "tr": "Bakır cezvede, sıcak kumda ağır ağır pişirilir.",
+          "de": "Langsam im Kupferkännchen auf heißem Sand gebrüht."
+        },
+        "price": 4,
+        "image": "/images/menu/turkish_coffee.webp",
+        "thumbnail": "/images/menu/thumbs/turkish_coffee.webp",
+        "available": true,
+        "vegetarian": true,
+        "vegan": true,
+        "spicy": 0,
+        "portion": "80 ml",
+        "allergens": [],
+        "calories": 10
+      },
+      {
+        "id": "turkish_tea",
+        "name": "Turkish Tea",
+        "displayName": {
+          "en": "Turkish Tea",
+          "ru": "Турецкий чай",
+          "tr": "Türk Çayı",
+          "de": "Türkischer Tee"
+        },
+        "description": {
+          "en": "Black tea served in a traditional tulip glass.",
+          "ru": "Чёрный чай в традиционном стакане-тюльпане.",
+          "tr": "Geleneksel ince belli bardakta siyah çay.",
+          "de": "Schwarztee im traditionellen Tulpenglas."
+        },
+        "price": 2.5,
+        "image": "/images/menu/turkish_tea.webp",
+        "thumbnail": "/images/menu/thumbs/turkish_tea.webp",
+        "available": true,
+        "vegetarian": true,
+        "vegan": true,
+        "spicy": 0,
+        "portion": "120 ml",
+        "allergens": [],
+        "calories": 2
+      },
+      {
+        "id": "mint_tea",
+        "name": "Mint Tea",
+        "displayName": {
+          "en": "Mint Tea",
+          "ru": "Мятный чай",
+          "tr": "Nane Çayı",
+          "de": "Minztee"
+        },
+        "description": {
+          "en": "A pot of herbal tea with fresh mint.",
+          "ru": "Чайник травяного чая со свежей мятой.",
+          "tr": "Taze naneli bitki çayı, demlikte servis edilir.",
+          "de": "Ein Kännchen Kräutertee mit frischer Minze."
+        },
+        "price": 4,
+        "image": "/images/menu/mint_tea.webp",
+        "thumbnail": "/images/menu/thumbs/mint_tea.webp",
+        "available": true,
+        "vegetarian": true,
+        "vegan": true,
+        "spicy": 0,
+        "portion": "400 ml",
+        "allergens": [],
+        "calories": 5
+      }
+    ]
+  },
+  {
+    "id": "cold_drinks",
+    "name": "Soft Drinks",
+    "displayName": {
+      "en": "Soft Drinks",
+      "ru": "Прохладительные напитки",
+      "tr": "Soğuk İçecekler",
+      "de": "Alkoholfreie Getränke"
+    },
+    "icon": "🍹",
+    "group": "beverages",
+    "items": [
+      {
+        "id": "orange_juice",
+        "name": "Fresh Orange Juice",
+        "displayName": {
+          "en": "Fresh Orange Juice",
+          "ru": "Свежевыжатый апельсиновый сок",
+          "tr": "Taze Portakal Suyu",
+          "de": "Frischer Orangensaft"
+        },
+        "description": {
+          "en": "Squeezed to order.",
+          "ru": "Выжимаем сразу после заказа.",
+          "tr": "Sipariş üzerine sıkılır.",
+          "de": "Frisch gepresst auf Bestellung."
+        },
+        "price": 6,
+        "image": "/images/menu/orange_juice.webp",
+        "thumbnail": "/images/menu/thumbs/orange_juice.webp",
+        "available": true,
+        "vegetarian": true,
+        "vegan": true,
+        "spicy": 0,
+        "portion": "250 ml",
+        "allergens": [],
+        "calories": 110
+      },
+      {
+        "id": "lemonade",
+        "name": "Homemade Lemonade",
+        "displayName": {
+          "en": "Homemade Lemonade",
+          "ru": "Домашний лимонад",
+          "tr": "Ev Yapımı Limonata",
+          "de": "Hausgemachte Limonade"
+        },
+        "description": {
+          "en": "Lemon juice, mint and ice.",
+          "ru": "Лимонный сок, мята и лёд.",
+          "tr": "Limon suyu, nane ve buz.",
+          "de": "Zitronensaft, Minze und Eis."
+        },
+        "price": 5,
+        "image": "/images/menu/lemonade.webp",
+        "thumbnail": "/images/menu/thumbs/lemonade.webp",
+        "available": true,
+        "vegetarian": true,
+        "vegan": true,
+        "spicy": 0,
+        "portion": "300 ml",
+        "allergens": [],
+        "calories": 120
+      },
+      {
+        "id": "smoothie",
+        "name": "Berry Smoothie",
+        "displayName": {
+          "en": "Berry Smoothie",
+          "ru": "Ягодный смузи",
+          "tr": "Orman Meyveli Smoothie",
+          "de": "Beeren-Smoothie"
+        },
+        "description": {
+          "en": "Blended strawberries, raspberries and crushed ice.",
+          "ru": "Взбитые клубника, малина и колотый лёд.",
+          "tr": "Çilek, ahududu ve kırılmış buz.",
+          "de": "Erdbeeren, Himbeeren und Crushed Ice."
+        },
+        "price": 7,
+        "image": "/images/menu/smoothie.webp",
+        "thumbnail": "/images/menu/thumbs/smoothie.webp",
+        "available": true,
+        "vegetarian": true,
+        "vegan": true,
+        "spicy": 0,
+        "portion": "350 ml",
+        "allergens": [],
+        "calories": 190
+      },
+      {
+        "id": "mineral_water",
+        "name": "Mineral Water",
+        "displayName": {
+          "en": "Mineral Water",
+          "ru": "Минеральная вода",
+          "tr": "Maden Suyu",
+          "de": "Mineralwasser"
+        },
+        "description": {
+          "en": "Still or sparkling.",
+          "ru": "Без газа или с газом.",
+          "tr": "Sade veya gazlı.",
+          "de": "Still oder mit Kohlensäure."
+        },
+        "price": 3,
+        "image": "/images/menu/mineral_water.webp",
+        "thumbnail": "/images/menu/thumbs/mineral_water.webp",
+        "available": true,
+        "vegetarian": true,
+        "vegan": true,
+        "spicy": 0,
+        "portion": "500 ml",
+        "allergens": [],
+        "calories": 0
+      }
+    ]
+  },
+  {
+    "id": "bar",
+    "name": "Bar",
+    "displayName": {
+      "en": "Bar",
+      "ru": "Бар",
+      "tr": "Bar",
+      "de": "Bar"
+    },
+    "icon": "🍷",
+    "group": "beverages",
+    "items": [
+      {
+        "id": "aperol",
+        "name": "Aperol Spritz",
+        "displayName": {
+          "en": "Aperol Spritz",
+          "ru": "Апероль шприц",
+          "tr": "Aperol Spritz",
+          "de": "Aperol Spritz"
+        },
+        "description": {
+          "en": "Aperol, prosecco, soda and orange.",
+          "ru": "Апероль, просекко, содовая и апельсин.",
+          "tr": "Aperol, prosecco, soda ve portakal.",
+          "de": "Aperol, Prosecco, Soda und Orange."
+        },
+        "price": 11,
+        "image": "/images/menu/aperol.webp",
+        "thumbnail": "/images/menu/thumbs/aperol.webp",
+        "available": true,
+        "vegetarian": false,
+        "vegan": false,
+        "spicy": 0,
+        "portion": "250 ml",
+        "allergens": [],
+        "calories": 160
+      },
+      {
+        "id": "mojito",
+        "name": "Mojito",
+        "displayName": {
+          "en": "Mojito",
+          "ru": "Мохито",
+          "tr": "Mojito",
+          "de": "Mojito"
+        },
+        "description": {
+          "en": "White rum, lime, mint, sugar and soda.",
+          "ru": "Белый ром, лайм, мята, сахар и содовая.",
+          "tr": "Beyaz rom, misket limonu, nane, şeker ve soda.",
+          "de": "Weißer Rum, Limette, Minze, Zucker und Soda."
+        },
+        "price": 11,
+        "image": "/images/menu/mojito.webp",
+        "thumbnail": "/images/menu/thumbs/mojito.webp",
+        "available": true,
+        "vegetarian": false,
+        "vegan": false,
+        "spicy": 0,
+        "portion": "300 ml",
+        "allergens": [],
+        "calories": 170
+      },
+      {
+        "id": "gin_tonic",
+        "name": "Gin & Tonic",
+        "displayName": {
+          "en": "Gin & Tonic",
+          "ru": "Джин-тоник",
+          "tr": "Cin Tonik",
+          "de": "Gin Tonic"
+        },
+        "description": {
+          "en": "Dry gin, tonic water, lime and ice.",
+          "ru": "Сухой джин, тоник, лайм и лёд.",
+          "tr": "Cin, tonik, misket limonu ve buz.",
+          "de": "Dry Gin, Tonic Water, Limette und Eis."
+        },
+        "price": 10,
+        "image": "/images/menu/gin_tonic.webp",
+        "thumbnail": "/images/menu/thumbs/gin_tonic.webp",
+        "available": true,
+        "vegetarian": false,
+        "vegan": false,
+        "spicy": 0,
+        "portion": "300 ml",
+        "allergens": [],
+        "calories": 150
+      },
+      {
+        "id": "red_wine",
+        "name": "Red Wine, glass",
+        "displayName": {
+          "en": "Red Wine, glass",
+          "ru": "Красное вино, бокал",
+          "tr": "Kırmızı Şarap, kadeh",
+          "de": "Rotwein, Glas"
+        },
+        "description": {
+          "en": "House red wine, dry.",
+          "ru": "Домашнее красное вино, сухое.",
+          "tr": "Sek ev şarabı.",
+          "de": "Roter Hauswein, trocken."
+        },
+        "price": 9,
+        "image": "/images/menu/red_wine.webp",
+        "thumbnail": "/images/menu/thumbs/red_wine.webp",
+        "available": true,
+        "vegetarian": false,
+        "vegan": false,
+        "spicy": 0,
+        "portion": "150 ml",
+        "allergens": [],
+        "calories": 125
+      },
+      {
+        "id": "white_wine",
+        "name": "White Wine, glass",
+        "displayName": {
+          "en": "White Wine, glass",
+          "ru": "Белое вино, бокал",
+          "tr": "Beyaz Şarap, kadeh",
+          "de": "Weißwein, Glas"
+        },
+        "description": {
+          "en": "House white wine, dry, served chilled.",
+          "ru": "Домашнее белое вино, сухое, подаётся охлаждённым.",
+          "tr": "Soğuk servis edilen sek ev şarabı.",
+          "de": "Weißer Hauswein, trocken, gekühlt serviert."
+        },
+        "price": 9,
+        "image": "/images/menu/white_wine.webp",
+        "thumbnail": "/images/menu/thumbs/white_wine.webp",
+        "available": true,
+        "vegetarian": false,
+        "vegan": false,
+        "spicy": 0,
+        "portion": "150 ml",
+        "allergens": [],
+        "calories": 120
+      },
+      {
+        "id": "beer",
+        "name": "Draught Beer",
+        "displayName": {
+          "en": "Draught Beer",
+          "ru": "Разливное пиво",
+          "tr": "Fıçı Bira",
+          "de": "Bier vom Fass"
+        },
+        "description": {
+          "en": "Cold lager, served with pretzels.",
+          "ru": "Холодный лагер, подаётся с крендельками.",
+          "tr": "Tuzlu krakerle servis edilen soğuk lager.",
+          "de": "Kühles Lagerbier, serviert mit Salzbrezeln."
+        },
+        "price": 6,
+        "image": "/images/menu/beer.webp",
+        "thumbnail": "/images/menu/thumbs/beer.webp",
+        "available": true,
+        "vegetarian": false,
+        "vegan": false,
+        "spicy": 0,
+        "portion": "500 ml",
+        "allergens": [
+          "gluten"
+        ],
+        "calories": 210
+      }
+    ]
+  }
+]

@@ -6,12 +6,14 @@ import type { Language, MenuItem } from '../../../types/menu';
 interface ServedToTableSectionProps {
   items: MenuItem[];
   language: Language;
+  currency: string;
   onItemClick: (item: MenuItem) => void;
 }
 
 export const ServedToTableSection = memo(function ServedToTableSection({
   items,
   language,
+  currency,
   onItemClick,
 }: ServedToTableSectionProps) {
   if (!items.length) return null;
@@ -24,7 +26,7 @@ export const ServedToTableSection = memo(function ServedToTableSection({
 
       <div className="mt-4 space-y-3">
         {items.map((item) => (
-          <MenuCard key={item.id} item={item} language={language} onClick={onItemClick} />
+          <MenuCard key={item.id} item={item} language={language} currency={currency} onClick={onItemClick} />
         ))}
       </div>
     </section>

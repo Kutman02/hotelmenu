@@ -5,7 +5,7 @@
 /**
  * Supported languages
  */
-export type Language = 'en' | 'ru' | 'tr';
+export type Language = 'en' | 'ru' | 'tr' | 'de';
 
 /**
  * Allergen information
@@ -13,28 +13,31 @@ export type Language = 'en' | 'ru' | 'tr';
 export interface Allergen {
   id: string;
   name: string;
+  displayName?: FieldTranslations;
   icon?: string;
 }
 
 /**
  * Translation for a specific field
- * Original name is not translated, only descriptions
  */
 export interface FieldTranslations {
   en?: string;
   ru?: string;
   tr?: string;
+  de?: string;
 }
 
 /**
- * Menu item with original name and translated descriptions
+ * Menu item with translated names and descriptions
  */
 export interface MenuItem {
   id: string;
-  name: string; // Original name (always the same, not translated)
+  name: string; // Original name, used when a translation is missing
+  displayName?: FieldTranslations; // Translated names
   description: FieldTranslations; // Translated descriptions
   price: number;
   image: string;
+  thumbnail?: string; // Small image for list cards, falls back to `image`
   available: boolean;
   isComplimentary?: boolean; // Included for all guests
   includedItems?: FieldTranslations[]; // Nested list for set menus

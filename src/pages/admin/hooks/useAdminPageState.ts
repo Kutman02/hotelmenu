@@ -80,9 +80,8 @@ export function useAdminPageState() {
       [
         item.id,
         item.name,
-        item.description.en,
-        item.description.ru,
-        item.description.tr,
+        ...Object.values(item.displayName ?? {}),
+        ...Object.values(item.description),
         category.id,
         getCategoryLabel(category),
       ]

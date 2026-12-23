@@ -9,37 +9,50 @@ const FOOTER_TEXT = {
   menuLabel: {
     en: 'Menu',
     ru: 'Меню',
-    tr: 'Menu',
+    tr: 'Menü',
+    de: 'Speisekarte',
   },
   contactLabel: {
     en: 'Contact details',
     ru: 'Контакты',
-    tr: 'Iletisim bilgileri',
+    tr: 'İletişim bilgileri',
+    de: 'Kontakt',
   },
   address: {
     en: 'Address',
     ru: 'Адрес',
     tr: 'Adres',
+    de: 'Adresse',
   },
   phone: {
     en: 'Phone',
     ru: 'Телефон',
     tr: 'Telefon',
+    de: 'Telefon',
   },
   email: {
     en: 'Email',
     ru: 'Email',
     tr: 'E-posta',
+    de: 'E-Mail',
   },
   website: {
     en: 'Website',
     ru: 'Сайт',
     tr: 'Web sitesi',
+    de: 'Webseite',
   },
   rights: {
     en: 'All rights reserved',
     ru: 'Все права защищены',
-    tr: 'Tum haklari saklidir',
+    tr: 'Tüm hakları saklıdır',
+    de: 'Alle Rechte vorbehalten',
+  },
+  photoCredits: {
+    en: 'Photo credits',
+    ru: 'Авторы фотографий',
+    tr: 'Fotoğraf kaynakları',
+    de: 'Bildnachweise',
   },
 } as const satisfies Record<string, Record<Language, string>>;
 
@@ -133,7 +146,10 @@ export function HomeFooter({ restaurant, currentLanguage }: HomeFooterProps) {
 
             <p className="px-1 text-[11px] font-semibold uppercase tracking-[0.14em] text-emerald-700/80">
               © {new Date().getFullYear()} {restaurant.displayName[currentLanguage]} ·{' '}
-              {FOOTER_TEXT.rights[currentLanguage]}
+              {FOOTER_TEXT.rights[currentLanguage]} ·{' '}
+              <a href="/photo-credits.html" className="underline underline-offset-2 hover:text-emerald-900">
+                {FOOTER_TEXT.photoCredits[currentLanguage]}
+              </a>
             </p>
           </div>
         </div>
