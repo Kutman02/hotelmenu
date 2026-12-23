@@ -61,3 +61,7 @@ npm run dev
 The hotel, contacts, prices, calories and allergens are sample data. Check all of them before using the project in a real restaurant.
 
 Photos come from Wikimedia Commons under free licenses. Authors and licenses are listed on the [photo credits page](https://kimeramenu.vercel.app/photo-credits.html).
+
+## License
+
+The code is available under the [MIT License](LICENSE). It does not cover the dish photos in `public/images/menu`, which keep their own licenses.
