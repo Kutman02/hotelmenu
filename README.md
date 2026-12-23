@@ -1,41 +1,63 @@
 # HotelMenu
 
-A multilingual digital menu for hotel restaurants. Guests scan a QR code, browse the dishes on their phone and order with the waiter. There is no cart and no sign-up.
+**English** · [Русский](README.ru.md)
 
-<img src="docs/menu-mobile.png" alt="HotelMenu on a phone" width="300" />
+A multilingual digital menu for hotel restaurants. Guests scan a QR code at the table, browse the dishes on their phone in their own language and order with the waiter. There is no cart, no sign-up and no app to install.
+
+**[Live demo](https://kimeramenu.vercel.app)**
+
+<p>
+  <img src="docs/images/menu-en.png" alt="Menu list on a phone" width="240" />
+  <img src="docs/images/details-en.png" alt="Dish details with price, calories and allergens" width="240" />
+  <img src="docs/images/languages.png" alt="Language switcher" width="240" />
+</p>
 
 ## Features
 
-- Five languages: English, Russian, Turkish, German and Kyrgyz. The choice is remembered on the device.
-- 44 dishes and drinks in 9 categories, each with a photo, price and portion size.
-- Dish details with calories, allergens, spiciness and vegetarian or vegan labels.
-- Compact, mobile-first layout with sticky category tabs and swipe-to-close sheets.
-- Lighter visual effects on low-end devices.
-- Admin panel at `/admin` for editing categories, dishes, translations and photos. It saves to the project's JSON files and is editable only in development mode.
+- **Five languages:** English, Russian, Turkish, German and Kyrgyz. The guest's choice is remembered on the device.
+- **Full menu:** 44 dishes and drinks in 9 categories, each with a photo, price and portion size.
+- **Dish details:** calories, allergens, spiciness and vegetarian or vegan labels.
+- **Made for phones:** compact cards, sticky category tabs and sheets that close with a swipe. Tablets and desktops get a multi-column grid.
+- **Light on weak devices:** blur, shadows and animations switch off on low-end hardware, slow connections and when the user prefers reduced motion.
+- **Admin panel:** edit categories, dishes, prices, translations and photos in the browser during development.
+
+<img src="docs/images/desktop.png" alt="Menu on a desktop screen" width="740" />
 
 ## Tech stack
 
-React 19, TypeScript, Vite, Tailwind CSS 4
+React 19 · TypeScript 6 · Vite 8 · Tailwind CSS 4 · deployed on Vercel
+
+The app is a static site. It has no backend: the menu is stored in JSON files in this repository.
 
 ## Getting started
 
+You need Node.js 20.19+ or 22.12+.
+
 ```bash
+git clone https://github.com/Kutman02/hotelmenu.git
+cd hotelmenu
 npm install
 npm run dev
 ```
 
-The menu is at `http://localhost:5173`, the admin panel at `http://localhost:5173/admin`.
+- Menu: http://localhost:5173
+- Admin panel: http://localhost:5173/admin
 
-## Menu data
+| Command | What it does |
+| --- | --- |
+| `npm run dev` | Starts the development server |
+| `npm run build` | Checks types and builds to `dist` |
+| `npm run preview` | Serves the production build locally |
+| `npm run lint` | Runs ESLint |
 
-The menu lives in `src/data/restaurants/main`:
+## Documentation
 
-- `info.json`: name, contacts, currency
-- `categories.json`: categories, dishes, prices, translations
-- `allergens.json`: allergen names
+- [Architecture](docs/ARCHITECTURE.md): code structure, data flow, how to add a language
+- [Deployment and QR code](docs/DEPLOYMENT.md): publishing on Vercel and printing the QR code
+- [Menu guide](docs/MENU_GUIDE.ru.md) (in Russian): changing dishes, prices and photos
 
-Dish photos are in `public/images/menu`, with small versions for the list in `thumbs`.
+## Demo data and photo credits
 
-## Photo credits
+The hotel, contacts, prices, calories and allergens are sample data. Check all of them before using the project in a real restaurant.
 
-The hotel, contacts and prices are demo data. Photos come from Wikimedia Commons under free licenses; authors are listed in [photo-credits.html](public/photo-credits.html).
+Photos come from Wikimedia Commons under free licenses. Authors and licenses are listed on the [photo credits page](https://kimeramenu.vercel.app/photo-credits.html).
